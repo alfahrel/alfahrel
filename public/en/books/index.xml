@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sat, 21 Nov 2026 03:18:28 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 04:22:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/en/books/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Studies in Pessimism</title>
+				<link>http://localhost:1313/en/books/studies-in-pessimism/</link>
+				<pubDate>Tue, 01 Dec 2026 04:22:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/books/studies-in-pessimism/</guid>
+				<description>&lt;p&gt;But all this contributes to increase the measures of suffering in human life out of all proportion to its pleasures; and the pains of life are made much worse for man by the fact that death is something very real to him. The brute flies from death instinctively without really knowing what it is, and therefore without ever contemplating it in the way natural to a man, who has this prospect always before his eyes. So that even if only a few brutes die a natural death, and most of them live only just long enough to transmit their species, and then, if not earlier, become the prey of some other animal.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Better Never to Have Been: The Harm of Coming into Existence</title>
+				<link>http://localhost:1313/en/books/better-never-to-have-been/</link>
+				<pubDate>Mon, 30 Nov 2026 04:22:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/books/better-never-to-have-been/</guid>
+				<description>&lt;p&gt;Better Never to Have Been argues for a number of related, highly provocative, views: (1) Coming into existence is always a serious harm. (2) It is always wrong to have children. (3) It is wrong not to abort fetuses at the earlier stages of gestation. (4) It would be better if, as a result of there being no new people, humanity became extinct. These views may sound unbelievable&amp;ndash;but anyone who reads Benatar will be obliged to take them seriously.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Proses (The Trial)</title>
 				<link>http://localhost:1313/en/books/proses-the-trial/</link>
@@ -33,13 +47,6 @@
 				<pubDate>Fri, 23 Oct 2026 04:22:28 +0700</pubDate>
 				<guid>http://localhost:1313/en/books/negeri-binatang/</guid>
 				<description>&lt;p&gt;The animals of Manor Farm live oppressed by Mr. Jones&amp;rsquo; cruel treatment. One day the animals forgot to be fed so they rebelled and took over the farm from humans, so that all the animals could live freely and happily. But eventually the rebellion was betrayed, and the fate of the animals was even worse than before, under the dictatorship of a pig named Napoleon.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Better Never to Have Been: The Harm of Coming into Existence</title>
-				<link>http://localhost:1313/en/books/better-never-to-have-been/</link>
-				<pubDate>Fri, 09 Oct 2026 04:22:28 +0700</pubDate>
-				<guid>http://localhost:1313/en/books/better-never-to-have-been/</guid>
-				<description>&lt;p&gt;Better Never to Have Been argues for a number of related, highly provocative, views: (1) Coming into existence is always a serious harm. (2) It is always wrong to have children. (3) It is wrong not to abort fetuses at the earlier stages of gestation. (4) It would be better if, as a result of there being no new people, humanity became extinct. These views may sound unbelievable&amp;ndash;but anyone who reads Benatar will be obliged to take them seriously.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Dhammapada</title>

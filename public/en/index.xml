@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sun, 22 Nov 2026 17:20:28 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 04:22:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Studies in Pessimism</title>
+				<link>http://localhost:1313/en/books/studies-in-pessimism/</link>
+				<pubDate>Tue, 01 Dec 2026 04:22:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/books/studies-in-pessimism/</guid>
+				<description>&lt;p&gt;But all this contributes to increase the measures of suffering in human life out of all proportion to its pleasures; and the pains of life are made much worse for man by the fact that death is something very real to him. The brute flies from death instinctively without really knowing what it is, and therefore without ever contemplating it in the way natural to a man, who has this prospect always before his eyes. So that even if only a few brutes die a natural death, and most of them live only just long enough to transmit their species, and then, if not earlier, become the prey of some other animal.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Better Never to Have Been: The Harm of Coming into Existence</title>
+				<link>http://localhost:1313/en/books/better-never-to-have-been/</link>
+				<pubDate>Mon, 30 Nov 2026 04:22:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/books/better-never-to-have-been/</guid>
+				<description>&lt;p&gt;Better Never to Have Been argues for a number of related, highly provocative, views: (1) Coming into existence is always a serious harm. (2) It is always wrong to have children. (3) It is wrong not to abort fetuses at the earlier stages of gestation. (4) It would be better if, as a result of there being no new people, humanity became extinct. These views may sound unbelievable&amp;ndash;but anyone who reads Benatar will be obliged to take them seriously.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Shine On You Crazy Diamond, Pts. 6-9</title>
 				<link>http://localhost:1313/en/songs/shine-on-you-crazy-diamond-pts-6-9/</link>
@@ -173,13 +187,6 @@
 				<pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/en/movies/the-last-temptation-of-christ/</guid>
 				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/qJKxg4p-Alk?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;The life of Jesus Christ, his journey through life as he faces the struggles all humans do, and his final temptation on the cross.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Better Never to Have Been: The Harm of Coming into Existence</title>
-				<link>http://localhost:1313/en/books/better-never-to-have-been/</link>
-				<pubDate>Fri, 09 Oct 2026 04:22:28 +0700</pubDate>
-				<guid>http://localhost:1313/en/books/better-never-to-have-been/</guid>
-				<description>&lt;p&gt;Better Never to Have Been argues for a number of related, highly provocative, views: (1) Coming into existence is always a serious harm. (2) It is always wrong to have children. (3) It is wrong not to abort fetuses at the earlier stages of gestation. (4) It would be better if, as a result of there being no new people, humanity became extinct. These views may sound unbelievable&amp;ndash;but anyone who reads Benatar will be obliged to take them seriously.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Dhammapada</title>

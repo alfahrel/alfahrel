@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sat, 21 Nov 2026 03:18:28 +0700</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 04:22:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/id/books/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Studies in Pessimism</title>
+				<link>http://localhost:1313/id/books/studies-in-pessimism/</link>
+				<pubDate>Tue, 01 Dec 2026 04:22:28 +0700</pubDate>
+				<guid>http://localhost:1313/id/books/studies-in-pessimism/</guid>
+				<description>&lt;p&gt;Namun, semua ini berkontribusi pada meningkatnya derajat penderitaan dalam kehidupan manusia hingga jauh melampaui kenikmatannya; dan penderitaan hidup menjadi jauh lebih berat bagi manusia karena kenyataan bahwa kematian adalah sesuatu yang sangat nyata baginya. Hewan melarikan diri dari kematian secara naluriah tanpa benar-benar mengetahui apa itu kematian, dan oleh karena itu tanpa pernah merenungkannya sebagaimana layaknya manusia, yang selalu memandang prospek tersebut di hadapannya. Sehingga, meskipun hanya sedikit hewan yang mati secara wajar, dan sebagian besar di antaranya hidup hanya cukup lama untuk meneruskan spesiesnya, lalu—jika tidak lebih awal—menjadi mangsa hewan lain.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Better Never to Have Been: The Harm of Coming into Existence</title>
+				<link>http://localhost:1313/id/books/better-never-to-have-been/</link>
+				<pubDate>Mon, 30 Nov 2026 04:22:28 +0700</pubDate>
+				<guid>http://localhost:1313/id/books/better-never-to-have-been/</guid>
+				<description>&lt;p&gt;Better Never to Have Been memperdebatkan sejumlah pandangan yang terkait dan sangat provokatif: (1) Berada/Exist selalu merupakan kerugian yang serius. (2) Selalu salah memiliki anak. (3) Adalah salah untuk tidak menggugurkan janin pada tahap awal kehamilan. (4) Akan lebih baik jika, sebagai akibat dari tidak adanya orang baru, umat manusia punah. Pandangan-pandangan ini mungkin terdengar sulit dipercaya&amp;ndash;tetapi siapa pun yang membaca Benatar akan diwajibkan untuk menganggapnya serius.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Proses (The Trial)</title>
 				<link>http://localhost:1313/id/books/proses-the-trial/</link>
@@ -33,13 +47,6 @@
 				<pubDate>Fri, 23 Oct 2026 04:22:28 +0700</pubDate>
 				<guid>http://localhost:1313/id/books/negeri-binatang/</guid>
 				<description>&lt;p&gt;Binatang-binatang di Pertanian Manor hidup tertindas akibat perlakuan Tuan Jones yang kejam. Suatu hari para binatang lupa diberi makan sehingga mereka memberontak dan mengambil alih pertanian itu dari manusia, agar semua binatang bisa hidup bebas dan bahagia. Tapi akhirnya pemberontakan dikhianati, dan nasib para binatang bahkan lebih buruk dari sebelumnya, di bawah kediktatoran seekor babi bernama Napoleon.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Better Never to Have Been: The Harm of Coming into Existence</title>
-				<link>http://localhost:1313/id/books/better-never-to-have-been/</link>
-				<pubDate>Fri, 09 Oct 2026 04:22:28 +0700</pubDate>
-				<guid>http://localhost:1313/id/books/better-never-to-have-been/</guid>
-				<description>&lt;p&gt;Better Never to Have Been memperdebatkan sejumlah pandangan yang terkait dan sangat provokatif: (1) Muncul selalu merupakan kerugian yang serius. (2) Selalu salah memiliki anak. (3) Adalah salah untuk tidak menggugurkan janin pada tahap awal kehamilan. (4) Akan lebih baik jika, sebagai akibat dari tidak adanya orang baru, umat manusia punah. Pandangan-pandangan ini mungkin terdengar sulit dipercaya&amp;ndash;tetapi siapa pun yang membaca Benatar akan diwajibkan untuk menganggapnya serius.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Dhammapada</title>

@@ -1,10 +1,10 @@
 ---
 title: "Better Never to Have Been: The Harm of Coming into Existence"
-date: '2026-10-09T04:22:28+07:00'
+date: '2026-11-30T04:22:28+07:00'
 bookMeta:
   author: "David Benatar"
   coverImage: "images/covers/better-never-to-have-been.jpg"
-  status: "Reading"
+  status: "Read"
   published: "2006"
   pages:  237
   type: Print
