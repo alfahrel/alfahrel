@@ -52,11 +52,11 @@
         ? t('toLight', 'Switch to light mode')
         : t('toDark', 'Switch to dark mode'));
     });
-    var brown = ground() === 'brown';
+    var gray = ground() === 'gray';
     $$('[data-nuno-ground-label]').forEach(function (el) {
-      el.textContent = brown
-        ? t('toGreen', 'Switch to green')
-        : t('toBrown', 'Switch to brown');
+      el.textContent = gray
+        ? t('toblack', 'Switch to black')
+        : t('togray', 'Switch to gray');
     });
   }
 
@@ -72,7 +72,7 @@
 
   $$('[data-nuno-ground-toggle]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var next = ground() === 'brown' ? 'green' : 'brown';
+      var next = ground() === 'gray' ? 'black' : 'gray';
       root.setAttribute('data-ground', next);
       if (store) store.setItem('nuno-ground', next);
       paintToggles();

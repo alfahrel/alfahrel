@@ -29,8 +29,8 @@
 :root {
   --accent-dark: #e8b04b;
   --accent-light: #9a5b12;
-  --font: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font: var(--mono);
   --pad-x: 64px;
   --maxw: 1280px;
   --nav-h: 60px; /* 36px controls + 12px padding each side */
@@ -39,25 +39,25 @@
 html[data-theme='dark'] { --accent: var(--accent-dark); }
 html[data-theme='light'] { --accent: var(--accent-light); }
 
-html[data-theme='dark'][data-ground='brown'] {
-  --bg: #1f1b17; --ink: #f3ede4; --muted: #a89f93;
-  --line: #3a332c; --surface: #2a241f; --accent-ink: #1f1b17;
-  --ground-swatch: #1b2823;
+html[data-theme='dark'][data-ground='gray'] {
+  --bg: #1e2022; --ink: #eef0f2; --muted: #9aa0a6;
+  --line: #33373b; --surface: #26292c; --accent-ink: #1e2022;
+  --ground-swatch: #101113;
 }
-html[data-theme='dark'][data-ground='green'] {
-  --bg: #1b2823; --ink: #f2ead9; --muted: #a9b3a6;
-  --line: #2f3e37; --surface: #233129; --accent-ink: #1b2823;
-  --ground-swatch: #3b2f27;
+html[data-theme='dark'][data-ground='black'] {
+  --bg: #000000; --ink: #f2f2f2; --muted: #8f8f8f;
+  --line: #232323; --surface: #0d0d0d; --accent-ink: #000000;
+  --ground-swatch: #000000;
 }
-html[data-theme='light'][data-ground='brown'] {
-  --bg: #faf6ef; --ink: #2b2621; --muted: #6f6759;
-  --line: #e6dfd3; --surface: #f0ebe2; --accent-ink: #faf6ef;
-  --ground-swatch: #1b2823;
+html[data-theme='light'][data-ground='gray'] {
+  --bg: #f4f5f6; --ink: #212427; --muted: #6b7075;
+  --line: #dcdee0; --surface: #eaeced; --accent-ink: #f4f5f6;
+  --ground-swatch: #101113;
 }
-html[data-theme='light'][data-ground='green'] {
-  --bg: #f3efe4; --ink: #1b2823; --muted: #5f6c65;
-  --line: #d9d3c4; --surface: #e8e2d2; --accent-ink: #f3efe4;
-  --ground-swatch: #3b2f27;
+html[data-theme='light'][data-ground='black'] {
+  --bg: #ffffff; --ink: #111111; --muted: #666666;
+  --line: #d4d4d4; --surface: #f0f0f0; --accent-ink: #ffffff;
+  --ground-swatch: #000000;
 }
 
 /* --- Reset ------------------------------------------------------------- */
@@ -2229,10 +2229,10 @@ a:hover { color: var(--accent); }
      would print as a solid block of toner. */
   html[data-theme='dark'],
   html[data-theme='light'],
-  html[data-theme='dark'][data-ground='brown'],
-  html[data-theme='dark'][data-ground='green'],
-  html[data-theme='light'][data-ground='brown'],
-  html[data-theme='light'][data-ground='green'] {
+  html[data-theme='dark'][data-ground='gray'],
+  html[data-theme='dark'][data-ground='black'],
+  html[data-theme='light'][data-ground='gray'],
+  html[data-theme='light'][data-ground='black'] {
     --bg: #fff;
     --ink: #000;
     --muted: #444;

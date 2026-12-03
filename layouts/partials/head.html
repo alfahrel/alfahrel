@@ -107,12 +107,12 @@
 {{- /* Theme + ground, applied synchronously so there is never a flash.
        Reads localStorage, falls back to the configured default or the OS. */ -}}
 {{- $fallback := $s.Params.defaultTheme | default "auto" -}}
-{{- $ground := $s.Params.ground | default "brown" -}}
+{{- $ground := $s.Params.ground | default "gray" -}}
 <script>
 (function(){var d=document.documentElement,s;try{s=localStorage}catch(e){}
 var t=s&&s.getItem('nuno-theme'),g=s&&s.getItem('nuno-ground'),f={{ $fallback }};
 if(t!=='light'&&t!=='dark'){t=(f==='light'||f==='dark')?f:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}
-if(g!=='brown'&&g!=='green'){g={{ $ground }}}
+if(g!=='gray'&&g!=='black'){g={{ $ground }}}
 d.setAttribute('data-theme',t);d.setAttribute('data-ground',g);d.style.colorScheme=t})();
 </script>
 

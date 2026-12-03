@@ -10,9 +10,30 @@
 		
 		
 		
-			<lastBuildDate>Sun, 22 Nov 2026 17:20:28 +0700</lastBuildDate>
+			<lastBuildDate>Wed, 02 Dec 2026 23:21:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/en/songs/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Alan’s Psychedelic Breakfast</title>
+				<link>http://localhost:1313/en/songs/alans-psychedelic-breakfast/</link>
+				<pubDate>Wed, 02 Dec 2026 23:21:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/songs/alans-psychedelic-breakfast/</guid>
+				<description>&lt;h2 id=&#34;about&#34;&gt;About&lt;a class=&#34;heading-anchor&#34; href=&#34;#about&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Alan’s Psychedelic Breakfast is a three-part instrumental track that serves as the finale for the album Atom Heart Mother.&lt;/p&gt;&#xA;&lt;p&gt;It is constructed as an audio scene of Pink Floyd roadie Alan Styles having breakfast, interrupted three times by instrumental musical pieces.&lt;/p&gt;&#xA;&lt;h2 id=&#34;lyrics&#34;&gt;Lyrics&lt;a class=&#34;heading-anchor&#34; href=&#34;#lyrics&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;[Intro: Alan Styles] &lt;br&gt;&#xA;&lt;em&gt;tap dripping, Alan enters the kitchen, various kitchen sounds&lt;/em&gt;  &lt;br&gt;&#xA;Oh, uh, me flakes &lt;br&gt;&#xA;Then, uh, I dunno &lt;br&gt;&#xA;Scrambled eggs, bacon, sausages, tomatoes, toast, coffee &lt;br&gt;&#xA;Marmalade, I like marmalade &lt;br&gt;&#xA;Yes, porridge is nice, any cereal, I like all cereals &lt;br&gt;&#xA;Oh, God \&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Summer ’68</title>
+				<link>http://localhost:1313/en/songs/summer-68/</link>
+				<pubDate>Wed, 02 Dec 2026 23:20:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/songs/summer-68/</guid>
+				<description>&lt;h2 id=&#34;about&#34;&gt;About&lt;a class=&#34;heading-anchor&#34; href=&#34;#about&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Track #3 on Pink Floyd’s 1970 album Atom Heart Mother. This song was written, composed and sung by Richard Wright. This song could be about dwelling on one-night-stands with girls he met touring with the band.&lt;/p&gt;&#xA;&lt;p&gt;This is the only other song from Atom Heart Mother to feature the brass section that was used on the titular suite.&lt;/p&gt;&#xA;&lt;h2 id=&#34;lyrics&#34;&gt;Lyrics&lt;a class=&#34;heading-anchor&#34; href=&#34;#lyrics&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;[Intro] &lt;br&gt;&#xA;Doo-doo, doo-doo-doo &lt;br&gt;&#xA;Doo-doo, doo-doo-doo \&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Atom Heart Mother</title>
+				<link>http://localhost:1313/en/songs/atom-heart-mother/</link>
+				<pubDate>Wed, 02 Dec 2026 22:20:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/songs/atom-heart-mother/</guid>
+				<description>&lt;h2 id=&#34;about&#34;&gt;About&lt;a class=&#34;heading-anchor&#34; href=&#34;#about&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;As the titular track in the 1970 album Atom Heart Mother, this is Pink Floyd’s longest uncut song (the longest cut song is “Shine On You Crazy Diamond,” with parts 1-5 and 6-9), timing in at 23:44 minutes long.&lt;/p&gt;&#xA;&lt;p&gt;“Atom Heart Mother” is a symphonic rock song, which is a blend between orchestral and rock sound. This song features the Ron Geesin Orchestra, as well as the John Alldis Choir. The only other song on the album to do this (as well as the only other song in Pink Floyd’s entire discography) is “Summer ‘68”.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Shine On You Crazy Diamond, Pts. 6-9</title>
 				<link>http://localhost:1313/en/songs/shine-on-you-crazy-diamond-pts-6-9/</link>
