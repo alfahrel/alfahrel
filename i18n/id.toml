@@ -463,7 +463,7 @@ other = "Penulis Lagu"
 other = "Label"
 
 [songReleased]
-other = "Tahun Rilis"
+other = "Tanggal Rilis"
 
 [songDuration]
 other = "Durasi"

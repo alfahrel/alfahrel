@@ -479,7 +479,7 @@ other = "Songwriter"
 other = "Label"
 
 [songReleased]
-other = "Release Year"
+other = "Release Date"
 
 [songDuration]
 other = "Duration"

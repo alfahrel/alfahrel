@@ -119,12 +119,12 @@ d.setAttribute('data-theme',t);d.setAttribute('data-ground',g);d.style.colorSche
 {{- /* Accent. Light mode always uses the darkened variant so accent text
        clears 4.5:1 on ivory. */ -}}
 {{- $accents := dict
-  "#e8b04b" "#9a5b12"
+  "#e8b04b" "#c20000"
   "#d97b4f" "#a8451f"
   "#0f766e" "#0f766e"
   "#8fb8d6" "#2f6b95" -}}
 {{- $a := lower ($s.Params.accent | default "#e8b04b") -}}
-{{- $aLight := lower ($s.Params.accentLight | default (index $accents $a) | default "#9a5b12") -}}
+{{- $aLight := lower ($s.Params.accentLight | default (index $accents $a) | default "#c20000") -}}
 {{- /* Fonts */ -}}
 <link rel="preload" href="{{ "fonts/nunito-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 
@@ -140,7 +140,7 @@ d.setAttribute('data-theme',t);d.setAttribute('data-ground',g);d.style.colorSche
        custom properties at the same specificity, so source order decides.
        Emitted whenever either value differs from the CSS defaults — testing
        only the dark accent would silently ignore a lone accentLight. */ -}}
-{{- if or (ne $a "#e8b04b") (ne $aLight "#9a5b12") }}
+{{- if or (ne $a "#e8b04b") (ne $aLight "#c20000") }}
 <style>:root{--accent-dark:{{ $a | safeCSS }};--accent-light:{{ $aLight | safeCSS }}}</style>
 {{- end }}
 

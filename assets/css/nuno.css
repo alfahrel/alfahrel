@@ -27,8 +27,8 @@
 
 /* --- Tokens ------------------------------------------------------------ */
 :root {
-  --accent-dark: #e8b04b;
-  --accent-light: #9a5b12;
+  --accent-dark: #afafaf;
+  --accent-light: #c20000;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --font: var(--mono);
   --pad-x: 64px;
@@ -550,7 +550,7 @@ a:hover { color: var(--accent); }
   text-wrap: pretty;
 }
 .search__empty-hint { font-size: 17px; color: var(--muted); line-height: 1.6; }
-.search__empty-link { font-size: 15px; font-weight: 800; color: var(--accent); }
+.search__empty-link { font-size: 15px; font-weight: 800; color: var(--accent); display: none; }
 
 /* --- Post -------------------------------------------------------------- */
 .post__header {
