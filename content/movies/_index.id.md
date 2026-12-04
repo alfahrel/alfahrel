@@ -1,5 +1,5 @@
 ---
-title: "Film & Serial"
+title: "Film"
 ---
 
-Beberapa film atau serial yang sudah atau sedang saya tonton.
+Beberapa film yang sudah atau sedang saya tonton.

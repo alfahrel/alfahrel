@@ -1,5 +1,5 @@
 ---
-title: "Movies & Series"
+title: "Movies"
 ---
 
-Some movies or series that I was already or currently watch.
+Some movies that I was already or currently watch.

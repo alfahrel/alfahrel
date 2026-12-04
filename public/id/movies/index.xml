@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Film &amp; Serial on fahrel[dot]my[dot]id</title>
+		<title>Film on fahrel[dot]my[dot]id</title>
 		<link>http://localhost:1313/id/movies/</link>
-		<description>Recent content in Film &amp; Serial on fahrel[dot]my[dot]id</description>
+		<description>Recent content in Film on fahrel[dot]my[dot]id</description>
 		<generator>Hugo</generator>
 		<language>id-ID</language>
 		
@@ -166,6 +166,13 @@
 				<pubDate>Thu, 16 Nov 2023 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/id/movies/the-turin-horse/</guid>
 				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/ZNkN_xCXozw?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Badai angin yang dahsyat dan penolakan seekor kuda yang disiksa untuk bekerja atau makan menandai awal dari akhir bagi seorang petani miskin dan putrinya.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Banshees of Inisherin</title>
+				<link>http://localhost:1313/id/movies/the-banshees-of-inisherin/</link>
+				<pubDate>Wed, 16 Nov 2022 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/id/movies/the-banshees-of-inisherin/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/uRu3zLOJN2c?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Dua sahabat karib mendapati diri mereka berada dalam kebuntuan ketika salah satu dari mereka tiba-tiba memutuskan hubungan mereka, yang menimbulkan konsekuensi mengkhawatirkan bagi keduanya.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

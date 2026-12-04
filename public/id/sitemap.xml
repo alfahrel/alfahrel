@@ -1448,6 +1448,19 @@
                 href="http://localhost:1313/id/songs/bergeming/"
                 />
   </url><url>
+    <loc>http://localhost:1313/id/movies/the-banshees-of-inisherin/</loc>
+    <lastmod>2022-11-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/movies/the-banshees-of-inisherin/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/movies/the-banshees-of-inisherin/"
+                />
+  </url><url>
     <loc>http://localhost:1313/id/categories/</loc>
     <xhtml:link
                 rel="alternate"
