@@ -2,13 +2,11 @@
 title: "Breathe (In the Air)"
 date: '2026-11-14T01:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Dark Side of the Moon"
   writer: "Richard Wright, David Gilmour & Roger Waters"
   released: "March 1, 1973"
   duration: "02:50"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Progressive Rock", "Psychedelic Rock"]
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"

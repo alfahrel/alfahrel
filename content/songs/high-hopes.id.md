@@ -2,13 +2,11 @@
 title: "High Hopes"
 date: '2026-11-17T05:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Division Bell"
   writer: "Polly Samson & David Gilmour"
   released: "Mar. 28, 1994"
   duration: "08:32"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Progressive Pop", "Art Rock", "Piano Rock"]
   coverImage: "images/album_covers/the-division-bell.png"

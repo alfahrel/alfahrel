@@ -122,7 +122,7 @@ defaultContentLanguageInSubdir = true
 
 [params]
   # --- palette -------------------------------------------------------------
-  accent = "#afafaf"    
+  accent = "#ff5050"    
   accentLight = ""        # empty = derive a darkened variant that clears 4.5:1
   ground = "gray"        # black | gray
   defaultTheme = "auto"   # dark | light | auto (auto follows the OS)

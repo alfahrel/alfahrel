@@ -2,7 +2,6 @@
 title: "Mother and Son"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Aleksandr Sokurov"
   writer: "Yuriy Arabov"
   released: 1997

@@ -2,7 +2,6 @@
 title: "The Turin Horse"
 date: 2023-11-16
 movieMeta:
-  status: "Watched"
   director: "Béla Tarr, Ágnes Hranitzky"
   writer: "László Krasznahorkai, Friedrich Nietzsche, Béla Tarr"
   released: 2011

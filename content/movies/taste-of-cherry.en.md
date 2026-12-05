@@ -2,7 +2,6 @@
 title: "Taste of Cherry"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Abbas Kiarostami"
   writer: "Abbas Kiarostami"
   released: 1997

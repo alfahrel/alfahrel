@@ -2,13 +2,11 @@
 title: "Alan’s Psychedelic Breakfast"
 date: '2026-12-02T23:21:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Atom Heart Mother"
   writer: "David Gilmour, Richard Wright, Nick Mason & Roger Waters"
   released: "Oct. 2, 1970"
   duration: "12:59"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Psychedelic Folk", "Spoken Word", "Folk"]
   coverImage: "images/album_covers/atom-heart-mother.png"

@@ -2,7 +2,6 @@
 title: "Oslo, August 31st"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Joachim Trier"
   writer: "Joachim Trier, Pierre Drieu la Rochelle, Eskil Vogt"
   released: 2011

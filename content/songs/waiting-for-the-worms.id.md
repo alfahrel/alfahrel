@@ -2,13 +2,11 @@
 title: "Waiting for the Worms"
 date: '2026-11-16T03:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Wall"
   writer: "Roger Waters"
   released: "Nov. 30, 1979"
   duration: "03:58"
-  country: "UK"
   language: "English"
   genre: ["Doom Metal", "Hard Rock", "Rock", "Art Rock"]
   coverImage: "images/album_covers/the-wall.png"

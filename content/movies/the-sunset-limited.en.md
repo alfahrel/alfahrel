@@ -2,7 +2,6 @@
 title: "The Sunset Limited"
 date: 2024-11-21
 movieMeta:
-  status: "Watched"
   director: "Tommy Lee Jones"
   writer: "Cormac McCarthy"
   released: 2011

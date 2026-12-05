@@ -2,13 +2,11 @@
 title: "Welcome to the Machine"
 date: '2026-11-22T17:19:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Wish You Were Here"
   writer: "Roger Waters"
   released: "Sep. 12, 1975"
   duration: "07:32"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Electronic", "Psychedelic Rock", "Concept Album"]
   coverImage: "images/album_covers/wish-you-were-here.png"

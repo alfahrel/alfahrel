@@ -2,7 +2,6 @@
 title: "The Last Temptation of Christ"
 date: 2026-10-10
 movieMeta:
-  status: "Watched"
   director: "Martin Scorsese"
   writer: "Nikos Kazantzakis, Paul Schrader"
   released: 1988

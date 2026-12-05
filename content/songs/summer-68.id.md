@@ -2,13 +2,11 @@
 title: "Summer ’68"
 date: '2026-12-02T23:20:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Atom Heart Mother"
   writer: "Richard Wright"
   released: "Oct. 2, 1970"
   duration: "05:29"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Progressive Pop", "Psychedelic Pop", "Folk"]
   coverImage: "images/album_covers/atom-heart-mother.png"

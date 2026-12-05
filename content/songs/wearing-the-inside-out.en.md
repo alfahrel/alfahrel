@@ -2,13 +2,11 @@
 title: "Wearing the Inside Out"
 date: '2026-11-17T03:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Division Bell"
   writer: "Anthony Moore & Richard Wright"
   released: "Mar. 28, 1994"
   duration: "06:50"
-  country: "UK"
   language: "English"
   genre: ["Soft Rock", "Smooth Jazz"]
   coverImage: "images/album_covers/the-division-bell.png"

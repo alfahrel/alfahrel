@@ -2,7 +2,6 @@
 title: "The Man from London"
 date: 2024-11-18
 movieMeta:
-  status: "Watched"
   director: "Béla Tarr, Ágnes Hranitzky"
   writer: "Georges Simenon, Béla Tarr, László Krasznahorkai"
   released: 2007

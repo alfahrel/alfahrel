@@ -2,13 +2,11 @@
 title: "Echoes"
 date: '2026-11-16T00:10:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Meddle"
   writer: "Roger Waters, David Gilmour, Richard Wright & Nick Mason"
   released: "Oct. 30, 1971"
   duration: "23:33"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Post-Rock", "Ambient", "Experimental Rock"]
   coverImage: "images/album_covers/meddle.png"

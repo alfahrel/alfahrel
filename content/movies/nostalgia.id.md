@@ -2,7 +2,6 @@
 title: "Nostalgia"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Andrei Tarkovsky"
   writer: "Andrei Tarkovsky, Tonino Guerra"
   released: 1983

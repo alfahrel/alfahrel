@@ -2,13 +2,11 @@
 title: "Bintang"
 date: '2024-03-03T01:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Jirapah"
   album: "Planetarium"
   writer: "Ken Jenie & Mar Galo"
   released: "Aug. 30, 2019"
   duration: "09:47"
-  country: "Indonesia"
   language: "Bahasa Indonesia"
   genre: ["Rock", "Bahasa Indonesia", "Indonesia"]
   coverImage: "images/album_covers/planetarium.png"

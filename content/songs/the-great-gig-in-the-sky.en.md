@@ -2,13 +2,11 @@
 title: "The Great Gig in the Sky"
 date: '2026-11-14T02:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Dark Side of the Moon"
   writer: "Clare Torry & Richard Wright"
   released: "March 1, 1973"
   duration: "04:43"
-  country: "UK"
   language: "English"
   genre: ["Experimental Rock", "Psychedelic Rock"]
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"

@@ -2,7 +2,6 @@
 title: "Damnation"
 date: 2024-11-19
 movieMeta:
-  status: "Watched"
   director: "Béla Tarr"
   writer: "László Krasznahorkai, Béla Tarr"
   released: 1988

@@ -2,7 +2,6 @@
 title: "There Is No Evil"
 date: 2024-03-10
 movieMeta:
-  status: "Watched"
   director: "Mohammad Rasoulof"
   writer: "Mohammad Rasoulof"
   released: 2020

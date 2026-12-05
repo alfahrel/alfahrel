@@ -2,7 +2,6 @@
 title: "My Dinner with Andre"
 date: 2026-03-21
 movieMeta:
-  status: "Watched"
   director: "Louis Malle"
   writer: "Wallace Shawn, Andre Gregory"
   released: 1981

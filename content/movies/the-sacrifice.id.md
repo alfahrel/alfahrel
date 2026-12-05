@@ -2,7 +2,6 @@
 title: "The Sacrifice"
 date: 2024-11-10
 movieMeta:
-  status: "Watched"
   director: "Andrei Tarkovsky"
   writer: "Andrei Tarkovsky"
   released: 1986

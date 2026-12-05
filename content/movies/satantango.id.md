@@ -2,7 +2,6 @@
 title: "Sátántangó"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Béla Tarr"
   writer: "László Krasznahorkai, Mihály Vig, Péter Dobai"
   released: 1994

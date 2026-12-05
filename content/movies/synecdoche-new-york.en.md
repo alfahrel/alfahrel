@@ -2,7 +2,6 @@
 title: "Synecdoche, New York"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Charlie Kaufman"
   writer: "Charlie Kaufman"
   released: 2008

@@ -2,13 +2,11 @@
 title: "Comfortably Numb"
 date: '2026-11-16T02:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Wall"
   writer: "David Gilmour & Roger Waters"
   released: "Nov. 30, 1979"
   duration: "06:23"
-  country: "UK"
   language: "English"
   genre: ["Concept Album", "Space Rock", "Rock"]
   coverImage: "images/album_covers/the-wall.png"

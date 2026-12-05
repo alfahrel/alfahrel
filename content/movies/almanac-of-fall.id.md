@@ -2,7 +2,6 @@
 title: "Almanac of Fall"
 date: 2024-11-19
 movieMeta:
-  status: "Watched"
   director: "Béla Tarr"
   writer: "Béla Tarr"
   released: 1984

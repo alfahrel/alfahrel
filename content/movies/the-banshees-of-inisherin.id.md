@@ -2,7 +2,6 @@
 title: "The Banshees of Inisherin"
 date: 2022-11-16
 movieMeta:
-  status: "Watched"
   director: "Martin McDonagh"
   writer: "Martin McDonagh"
   released: 2022

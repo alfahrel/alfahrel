@@ -2,13 +2,11 @@
 title: "Any Colour You Like"
 date: '2026-11-14T03:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Dark Side of the Moon"
   writer: "Richard Wright, Nick Mason & David Gilmour"
   released: "March 1, 1973"
   duration: "03:26"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Instrumental", "Psychedelic Rock"]
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"

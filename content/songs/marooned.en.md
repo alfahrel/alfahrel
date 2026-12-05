@@ -2,13 +2,11 @@
 title: "Marooned"
 date: '2026-11-17T02:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Division Bell"
   writer: "Richard Wright & David Gilmour"
   released: "Mar. 28, 1994"
   duration: "05:31"
-  country: "UK"
   language: "English"
   genre: ["Rock", "UK Rock", "Ambient", "Instrumental"]
   coverImage: "images/album_covers/the-division-bell.png"

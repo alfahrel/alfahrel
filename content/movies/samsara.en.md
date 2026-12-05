@@ -2,7 +2,6 @@
 title: "Samsara"
 date: 2025-11-14
 movieMeta:
-  status: "Watched"
   director: "Ron Fricke"
   writer: "Ron Fricke, Mark Magidson"
   released: 2011

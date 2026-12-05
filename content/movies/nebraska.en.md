@@ -2,7 +2,6 @@
 title: "Nebraska"
 date: 2024-03-10
 movieMeta:
-  status: "Watched"
   director: "Alexander Payne"
   writer: "Bob Nelson"
   released: 2013

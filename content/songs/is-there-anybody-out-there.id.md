@@ -2,13 +2,11 @@
 title: "Is There Anybody Out There?"
 date: '2026-11-16T01:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Wall"
   writer: "Bob Ezrin & Roger Waters"
   released: "Nov. 30, 1979"
   duration: "02:42"
-  country: "UK"
   language: "English"
   genre: ["UK Rock", "Progressive Rock", "Rock"]
   coverImage: "images/album_covers/the-wall.png"

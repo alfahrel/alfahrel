@@ -2,13 +2,11 @@
 title: "Pigs (Three Different Ones)"
 date: '2026-11-15T02:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Animals"
   writer: "Roger Waters"
   released: "Jan. 23, 1977"
   duration: "11:26"
-  country: "UK"
   language: "English"
   genre: ["Experimental Rock", "Psychedelic Rock"]
   coverImage: "images/album_covers/animals.png"

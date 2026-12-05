@@ -2,7 +2,6 @@
 title: "Andrei Rublev"
 date: 2025-03-10
 movieMeta:
-  status: "Watched"
   director: "Andrei Tarkovsky"
   writer: "Andrei Konchalovsky, Andrei Tarkovsky"
   released: 1966

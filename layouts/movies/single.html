@@ -12,7 +12,7 @@
   </div>
   <div class="post__meta">
     <span>{{ .Date.Format (.Site.Params.DateFormat | default "January 2, 2006") }}</span>
-    <span>{{ $status }}</span>
+    <!-- <span>{{ $status }}</span> -->
   </div>
 </header>
 
@@ -44,7 +44,7 @@
       {{- with $m.runtime }}<div><dt>{{ i18n "movieRuntime" }}</dt><dd>{{ . }}</dd></div>{{ end }}
       {{- with $m.country }}<div><dt>{{ i18n "movieCountry" }}</dt><dd>{{ . }}</dd></div>{{ end }}
       {{- with $m.language }}<div><dt>{{ i18n "movieLanguage" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-      <div><dt>{{ i18n "movieStatus" }}</dt><dd>{{ $status }}</dd></div>
+      <!-- <div><dt>{{ i18n "movieStatus" }}</dt><dd>{{ $status }}</dd></div> -->
       {{- with $m.genre }}<div><dt>{{ i18n "movieGenre" }}</dt><dd>{{ delimit . ", " }}</dd></div>{{ end }}
     </dl>
 

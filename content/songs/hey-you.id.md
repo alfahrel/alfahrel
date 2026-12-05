@@ -2,13 +2,11 @@
 title: "Hey You"
 date: '2026-11-16T01:10:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Wall"
   writer: "Roger Waters"
   released: "Nov. 30, 1979"
   duration: "04:39"
-  country: "UK"
   language: "English"
   genre: ["Rock Opera", "England", "Rock", "Art Rock"]
   coverImage: "images/album_covers/the-wall.png"

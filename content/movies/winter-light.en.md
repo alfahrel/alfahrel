@@ -2,7 +2,6 @@
 title: "Winter Light"
 date: 2024-11-14
 movieMeta:
-  status: "Watched"
   director: "Ingmar Bergman"
   writer: "Ingmar Bergman"
   released: 1963

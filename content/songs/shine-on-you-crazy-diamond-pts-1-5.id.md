@@ -2,13 +2,11 @@
 title: "Shine On You Crazy Diamond, Pts. 1-5"
 date: '2026-11-22T17:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Wish You Were Here"
   writer: "David Gilmour, Richard Wright & Roger Waters"
   released: "Sep. 12, 1975"
   duration: "13:33"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Concept Album", "Blues Rock", "Space Rock"]
   coverImage: "images/album_covers/wish-you-were-here.png"

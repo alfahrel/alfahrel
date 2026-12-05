@@ -12,7 +12,7 @@
   </div>
   <div class="post__meta">
     <span>{{ .Date.Format (.Site.Params.DateFormat | default "January 2, 2006") }}</span>
-    <span>{{ $status }}</span>
+    <!-- <span>{{ $status }}</span> -->
   </div>
 </header>
 
@@ -46,7 +46,7 @@
       {{- with $m.duration }}<div><dt>{{ i18n "songDuration" }}</dt><dd>{{ . }}</dd></div>{{ end }}
       {{- with $m.country }}<div><dt>{{ i18n "songCountry" }}</dt><dd>{{ . }}</dd></div>{{ end }}
       {{- with $m.language }}<div><dt>{{ i18n "songLanguage" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-      <div><dt>{{ i18n "songStatus" }}</dt><dd>{{ $status }}</dd></div>
+      <!-- <div><dt>{{ i18n "songStatus" }}</dt><dd>{{ $status }}</dd></div> -->
       {{- with $m.genre }}<div><dt>{{ i18n "songGenre" }}</dt><dd>{{ delimit . ", " }}</dd></div>{{ end }}
     </dl>
 

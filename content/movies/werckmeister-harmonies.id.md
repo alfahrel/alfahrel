@@ -2,7 +2,6 @@
 title: "Werckmeister Harmonies"
 date: 2024-11-20
 movieMeta:
-  status: "Watched"
   director: "Béla Tarr, Ágnes Hranitzky"
   writer: "László Krasznahorkai, Béla Tarr, Péter Dobai"
   released: 2000

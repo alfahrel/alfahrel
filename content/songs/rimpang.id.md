@@ -2,13 +2,11 @@
 title: "Rimpang"
 date: '2023-03-03T03:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Efek Rumah Kaca"
   album: "Rimpang"
   writer: "Akbar Bagus Sudibyo & Cholil Mahmud"
   released: "Jan. 27, 2023"
   duration: "03:44"
-  country: "Indonesia"
   language: "Bahasa Indonesia"
   genre: ["Rock", "Bahasa Indonesia", "Indonesia", "Alternative"]
   coverImage: "images/album_covers/rimpang.png"

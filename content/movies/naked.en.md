@@ -2,7 +2,6 @@
 title: "Naked"
 date: 2025-12-10
 movieMeta:
-  status: "Watched"
   director: "Mike Leigh"
   writer: "Mike Leigh"
   released: 1993

@@ -2,13 +2,11 @@
 title: "Keep Talking"
 date: '2026-11-17T04:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "The Division Bell"
   writer: "Polly Samson, Richard Wright & David Gilmour"
   released: "Mar. 28, 1994"
   duration: "06:11"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Spoken Word", "Art Rock"]
   coverImage: "images/album_covers/the-division-bell.png"

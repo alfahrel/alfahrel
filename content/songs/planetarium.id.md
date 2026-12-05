@@ -2,13 +2,11 @@
 title: "Planetarium"
 date: '2024-03-03T02:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Jirapah"
   album: "Planetarium"
   writer: "Mar Galo & Ken Jenie"
   released: "Aug. 30, 2019"
   duration: "08:02"
-  country: "Indonesia"
   language: "Bahasa Indonesia"
   genre: ["Rock", "Bahasa Indonesia", "Indonesia"]
   coverImage: "images/album_covers/planetarium.png"

@@ -2,13 +2,11 @@
 title: "Dogs"
 date: '2026-11-15T01:18:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Animals"
   writer: "Roger Waters & David Gilmour"
   released: "Jan. 23, 1977"
   duration: "17:06"
-  country: "UK"
   language: "English"
   genre: ["Experimental Rock", "Psychedelic Rock"]
   coverImage: "images/album_covers/animals.png"

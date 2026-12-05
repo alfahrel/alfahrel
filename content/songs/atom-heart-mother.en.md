@@ -2,13 +2,11 @@
 title: "Atom Heart Mother"
 date: '2026-12-02T22:20:28+07:00'
 songMeta:
-  status: "Listened"
   artist: "Pink Floyd"
   album: "Atom Heart Mother"
   writer: "Ron Geesin, Richard Wright, Nick Mason, David Gilmour & Roger Waters"
   released: "Oct. 2, 1970"
   duration: "23:42"
-  country: "UK"
   language: "English"
   genre: ["Rock", "Symphonic Rock", "Avant-Garde", "Orchestral"]
   coverImage: "images/album_covers/atom-heart-mother.png"

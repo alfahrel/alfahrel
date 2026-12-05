@@ -2,7 +2,6 @@
 title: "Solaris"
 date: 2025-11-10
 movieMeta:
-  status: "Watched"
   director: "Andrei Tarkovsky"
   writer: "Stanislaw Lem, Fridrikh Gorenshteyn, Andrei Tarkovsky"
   released: 1972
