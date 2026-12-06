@@ -54,6 +54,58 @@
                 href="http://localhost:1313/id/books/studies-in-pessimism/"
                 />
   </url><url>
+    <loc>http://localhost:1313/en/songs/dramatic-theme/</loc>
+    <lastmod>2026-12-05T23:23:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/dramatic-theme/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/dramatic-theme/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/en/songs/</loc>
+    <lastmod>2026-12-05T23:23:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/en/songs/cymbaline/</loc>
+    <lastmod>2026-12-05T23:22:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/cymbaline/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/cymbaline/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/en/songs/cirrus-minor/</loc>
+    <lastmod>2026-12-05T23:21:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/cirrus-minor/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/cirrus-minor/"
+                />
+  </url><url>
     <loc>http://localhost:1313/en/songs/alans-psychedelic-breakfast/</loc>
     <lastmod>2026-12-02T23:21:28+07:00</lastmod>
     <xhtml:link
@@ -65,19 +117,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/songs/alans-psychedelic-breakfast/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/en/songs/</loc>
-    <lastmod>2026-12-02T23:21:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/songs/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/songs/"
                 />
   </url><url>
     <loc>http://localhost:1313/en/songs/summer-68/</loc>
