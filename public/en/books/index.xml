@@ -10,13 +10,20 @@
 		
 		
 		
-			<lastBuildDate>Tue, 01 Dec 2026 04:22:28 +0700</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 16:49:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/en/books/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Satantango</title>
+				<link>http://localhost:1313/en/books/satantango/</link>
+				<pubDate>Sun, 06 Dec 2026 16:49:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/books/satantango/</guid>
+				<description>&lt;p&gt;Already famous as the inspiration for the filmmaker Béla Tarr’s six-hour masterpiece, Satantango is proof that “the devil has all the good times.”&lt;/p&gt;&#xA;&lt;p&gt;The story of Satantango, spread over a couple of days of endless rain, focuses on the dozen remaining inhabitants of an unnamed isolated hamlet: failures stuck in the middle of nowhere.&lt;/p&gt;&#xA;&lt;p&gt;Schemes, crimes, infidelities, hopes of escape, and above all trust and its constant betrayal are Krasznahorkai’s meat. “At the center of Satantango,” George Szirtes has said, “is the eponymous drunken dance, referred to here sometimes as a tango and sometimes as a csardas. It takes place at the local inn where everyone is drunk. . . . Their world is rough and ready, lost somewhere between the comic and the tragic, in one small insignificant corner of the cosmos. Theirs is the dance of death.”&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Studies in Pessimism</title>
 				<link>http://localhost:1313/en/books/studies-in-pessimism/</link>
-				<pubDate>Tue, 01 Dec 2026 04:22:28 +0700</pubDate>
+				<pubDate>Sun, 06 Dec 2026 16:48:28 +0700</pubDate>
 				<guid>http://localhost:1313/en/books/studies-in-pessimism/</guid>
 				<description>&lt;p&gt;But all this contributes to increase the measures of suffering in human life out of all proportion to its pleasures; and the pains of life are made much worse for man by the fact that death is something very real to him. The brute flies from death instinctively without really knowing what it is, and therefore without ever contemplating it in the way natural to a man, who has this prospect always before his eyes. So that even if only a few brutes die a natural death, and most of them live only just long enough to transmit their species, and then, if not earlier, become the prey of some other animal.&lt;/p&gt;</description>
 			</item>

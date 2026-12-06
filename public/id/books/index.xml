@@ -10,13 +10,20 @@
 		
 		
 		
-			<lastBuildDate>Tue, 01 Dec 2026 04:22:28 +0700</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 16:49:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/id/books/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Satantango</title>
+				<link>http://localhost:1313/id/books/satantango/</link>
+				<pubDate>Sun, 06 Dec 2026 16:49:28 +0700</pubDate>
+				<guid>http://localhost:1313/id/books/satantango/</guid>
+				<description>&lt;p&gt;Sudah terkenal sebagai sumber inspirasi bagi karya agung berdurasi enam jam karya sutradara Béla Tarr, &lt;em&gt;Satantango&lt;/em&gt; adalah bukti bahwa “setanlah yang menikmati semua kesenangan.”&lt;/p&gt;&#xA;&lt;p&gt;Kisah &lt;em&gt;Satantango&lt;/em&gt;, yang berlangsung selama beberapa hari di tengah hujan tak berujung, berfokus pada selusin penduduk yang tersisa di sebuah dusun terpencil tanpa nama: orang-orang yang gagal dan terjebak di tengah-tengah tempat terpencil.&lt;/p&gt;&#xA;&lt;p&gt;Intrik, kejahatan, perselingkuhan, harapan untuk melarikan diri, dan di atas segalanya, kepercayaan serta pengkhianatan yang terus-menerus terjadi adalah bahan utama karya Krasznahorkai. “Inti dari Satantango,” kata George Szirtes, “adalah tarian mabuk yang menjadi judulnya, yang di sini kadang disebut sebagai tango dan kadang sebagai csardas. Tarian itu berlangsung di penginapan setempat di mana semua orang mabuk. . . . Dunia mereka kasar dan apa adanya, tersesat di antara komedi dan tragedi, di sudut kecil yang tak berarti di alam semesta. Tarian mereka adalah tarian kematian.”&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Studies in Pessimism</title>
 				<link>http://localhost:1313/id/books/studies-in-pessimism/</link>
-				<pubDate>Tue, 01 Dec 2026 04:22:28 +0700</pubDate>
+				<pubDate>Sun, 06 Dec 2026 16:48:28 +0700</pubDate>
 				<guid>http://localhost:1313/id/books/studies-in-pessimism/</guid>
 				<description>&lt;p&gt;Namun, semua ini berkontribusi pada meningkatnya derajat penderitaan dalam kehidupan manusia hingga jauh melampaui kenikmatannya; dan penderitaan hidup menjadi jauh lebih berat bagi manusia karena kenyataan bahwa kematian adalah sesuatu yang sangat nyata baginya. Hewan melarikan diri dari kematian secara naluriah tanpa benar-benar mengetahui apa itu kematian, dan oleh karena itu tanpa pernah merenungkannya sebagaimana layaknya manusia, yang selalu memandang prospek tersebut di hadapannya. Sehingga, meskipun hanya sedikit hewan yang mati secara wajar, dan sebagian besar di antaranya hidup hanya cukup lama untuk meneruskan spesiesnya, lalu—jika tidak lebih awal—menjadi mangsa hewan lain.&lt;/p&gt;</description>
 			</item>

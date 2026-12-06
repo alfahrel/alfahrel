@@ -2,6 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/id/</loc>
+    <lastmod>2026-12-06T16:49:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/books/</loc>
+    <lastmod>2026-12-06T16:49:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/books/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/books/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/books/satantango/</loc>
+    <lastmod>2026-12-06T16:49:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/books/satantango/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/books/satantango/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/books/studies-in-pessimism/</loc>
+    <lastmod>2026-12-06T16:48:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/books/studies-in-pessimism/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/books/studies-in-pessimism/"
+                />
+  </url><url>
     <loc>http://localhost:1313/id/songs/alans-psychedelic-breakfast/</loc>
     <lastmod>2026-12-02T23:21:28+07:00</lastmod>
     <xhtml:link
@@ -13,19 +65,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/songs/alans-psychedelic-breakfast/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/</loc>
-    <lastmod>2026-12-02T23:21:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/songs/</loc>
@@ -65,32 +104,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/songs/atom-heart-mother/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/books/</loc>
-    <lastmod>2026-12-01T04:22:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/books/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/books/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/books/studies-in-pessimism/</loc>
-    <lastmod>2026-12-01T04:22:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/books/studies-in-pessimism/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/books/studies-in-pessimism/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/books/better-never-to-have-been/</loc>

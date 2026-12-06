@@ -1,10 +1,10 @@
 ---
 title: "Studies in Pessimism"
-date: '2026-12-01T04:22:28+07:00'
+date: '2026-12-06T16:48:28+07:00'
 bookMeta:
   author: "Arthur Schopenhauer"
   coverImage: "images/covers/studies-in-pessimism.png"
-  status: "Reading"
+  status: "Read"
   published: "1890"
   pages:  76
   type: Print
