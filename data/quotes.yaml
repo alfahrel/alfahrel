@@ -8,14 +8,23 @@
 # site root — your file replaces this one wholesale, it does not merge into it.
 en:
   lines:
+    - pre: "just a digital shelf \n"
+      accent: "nothing important"
     - pre: "change the language \n"
-      accent: "from the navbar"
+      accent: "according to your preference"
+    - pre: "change the theme \n"
+      accent: "if it too bright or too dark"
     - pre: "use search if you looking \n"
       accent: "for something spesific"
 
+
 id:
   lines:    
+    - pre: "hanya sebuah rak digital \n"
+      accent: "tidak ada yang penting"
     - pre: "ubah bahasa situs \n"
-      accent: "dari navbar diatas"
+      accent: "sesuai preferensi"
+    - pre: "ubah tema situs \n"
+      accent: "jika terlalu terang atau gelap"
     - pre: "gunakan fitur pencarian untuk \n"
       accent: "menemukan sesuatu spesifik"
