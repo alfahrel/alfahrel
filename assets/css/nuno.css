@@ -185,7 +185,8 @@ a:hover { color: var(--accent); }
 
 /* --- Masthead ---------------------------------------------------------- */
 .masthead {
-  display: grid;
+  /* display: grid; */
+  display: none;
   grid-template-columns: 1fr 420px;
   gap: 48px;
   align-items: end;

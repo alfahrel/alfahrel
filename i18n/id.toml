@@ -100,7 +100,7 @@ other = "Tekan {{ .key }} di mana saja pada situs ini untuk membukanya."
 other = "Item baru"
  
 [archiveCount]
-other = "Rak buku"
+other = ""
 # other = "Arsip · {{ .count }}"
  
 [archiveCountArrow]

@@ -102,7 +102,7 @@ other = "Recent item"
 # other = "Recent Writing"
 
 [archiveCount]
-one = "Bookshelf"
+# one = "Bookshelf"
 # one = "Archive · {{ .count }}"
 other = ""
 # other = "Archive · {{ .count }}"

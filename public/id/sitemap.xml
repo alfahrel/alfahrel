@@ -2,8 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/id/songs/absolutely-curtains/</loc>
+    <lastmod>2026-12-06T23:23:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/absolutely-curtains/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/absolutely-curtains/"
+                />
+  </url><url>
     <loc>http://localhost:1313/id/</loc>
-    <lastmod>2026-12-06T16:49:28+07:00</lastmod>
+    <lastmod>2026-12-06T23:23:28+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
@@ -13,6 +26,45 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/songs/</loc>
+    <lastmod>2026-12-06T23:23:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/songs/stay/</loc>
+    <lastmod>2026-12-06T23:22:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/stay/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/stay/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/songs/mudmen/</loc>
+    <lastmod>2026-12-06T23:21:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/songs/mudmen/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/songs/mudmen/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/books/</loc>
@@ -65,19 +117,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/songs/dramatic-theme/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/songs/</loc>
-    <lastmod>2026-12-05T23:23:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/songs/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/songs/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/songs/cymbaline/</loc>
