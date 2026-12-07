@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5F7YHcQPCRUNfUehsjgAu1?si=ef4a4a7f4bc949c9"
 ---
 
-## Tentang
 Sebuah lagu instrumental yang mengikuti lagu “Wot’s… Uh the Deal.”
 
 Lagu ini mirip dengan lagu ketiga dalam album tersebut, “Burning Bridges”, namun melakukan eksperimen lebih lanjut dengan tema dan leitmotif lagu tersebut. Tanda irama juga diubah dari 6/8 menjadi 4/4.

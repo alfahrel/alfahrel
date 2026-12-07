@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5a4MgIUSf9K8wXLSm6xPEx?si=efc95e2729a640da"
 ---
 
-## Tentang
 Lagu ini bercerita tentang nostalgia, penyesalan, dan berakhirnya segala sesuatu seiring berjalannya waktu. Ini adalah lagu terakhir dari album kedua terakhir Pink Floyd.
 
 Lagu ini selama 20 tahun dianggap sebagai lagu perpisahan band tersebut (hingga David Gilmour dan Nick Mason kembali bersatu untuk menggarap penghormatan terakhir bagi almarhum Richard Wright) dan terdengar seperti itu, karena terdapat banyak referensi, baik dalam musik maupun lirik, ke lagu-lagu Pink Floyd sebelumnya, serta diakhiri dengan rekaman suara manajer Pink Floyd saat itu, Steve O'Rourke, sementara “Astronomy Domine,” lagu pertama dari album debut Pink Floyd, dibuka dengan rekaman suara Peter Jenner, produser Pink Floyd saat itu.

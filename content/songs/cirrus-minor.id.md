@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/7s4oBJSqvvR1dulnoLanV2?si=120001e5f0f34d29"
 ---
 
-## Tentang
 “Cirrus Minor” adalah lagu pertama dalam album *Soundtrack from the Film More* tahun 1969.
 
 Lagu ini berdurasi 5 menit 15 detik. Lagu ini ditulis oleh Roger Waters dan dibawakan bersama David Gilmour (vokal, gitar) serta Richard Wright (organ). Lagu ini memiliki nuansa halusinogenik dan pastoral, dengan suara organ Farfisa yang menonjol serta efek suara burung, mirip dengan yang kemudian muncul pada lagu “Grantchester Meadows” di album *Ummagumma* pada tahun yang sama. Lagu ini juga dimasukkan dalam album kompilasi Pink Floyd, *Relics*. Lagu ini tidak menggunakan drum atau perkusi apa pun, yang menciptakan suasana yang cukup unik. Bagian coda organ Farfisa-nya mirip dengan yang terdapat pada bagian “Celestial Voices” dalam lagu “A Saucerful of Secrets”. Sementara satu lapisan organ Farfisa memberikan fondasi yang megah dengan urutan akord Em-Bm-D-A-G-D-B, sekitar seperempat bagian coda, Wright memperkenalkan lapisan organ Farfisa lainnya yang, setelah diproses melalui efek gema piringan Binson Echorec, menghasilkan suara berputar-putar, bergetar, dan bergema yang melayang di atas fondasi yang telah dijelaskan sebelumnya.

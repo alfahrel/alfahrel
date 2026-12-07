@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"
   spotifyUrl: "https://open.spotify.com/track/6FBPOJLxUZEair6x4kLDhf?si=bd196b2e02764da2"
 ---
-## About
 An instrumental track featuring keyboard and guitar solos, “Any Colour You Like” has no lyrics or sound clips but many can interpret the song’s message to be – you are the master of your universe, your own destiny so make it any colour you like. Ironically, the actual meaning of the title is the complete opposite – it refers to the illusion of choice.
 
 This is the only Pink Floyd track with songwriting credits to the trio of David Gilmour, Nick Mason, Richard Wright before Wright’s death in 2008. (2014’s Endless River album featured many posthumous tracks.)

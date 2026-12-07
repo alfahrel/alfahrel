@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"
   spotifyUrl: "https://open.spotify.com/track/1tDWVeCR9oWGX8d5J9rswk?si=f7ad710a11d04953"
 ---
-## Tentang
 “Eclipse” adalah lagu kesepuluh dan terakhir dari album tahun 1973 milik band rock progresif Inggris, Pink Floyd, berjudul *The Dark Side of the Moon*.
 
 Lagu ini diciptakan oleh Roger Waters, dengan harmoni oleh David Gilmour. Setelah Waters hengkang, Gilmour yang menyanyikan vokal utama saat tampil di panggung.

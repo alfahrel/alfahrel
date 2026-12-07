@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/planetarium.png"
   spotifyUrl: "https://open.spotify.com/track/4DJ0pRKxaMGeS2VF9rAU7w?si=936934a06c194689"
 ---
-## Tentang
 -
 
 ## Lirik

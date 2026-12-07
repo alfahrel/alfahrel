@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2jvuMDqBK04WvCYYz5qjvG?si=f0d16164026e45c0"
 ---
 
-## About
 “Dogs”, originally entitled “You’ve Gotta Be Crazy”, began as a sprawling jam that was turned into a multi-part suite about the sadness that occurs from trying to find your place in the world and getting stuck up in the race of the day to day life.
 
 Thematically, the song connives people in life who are symbolised as dogs. “Dogs”, over 17 minutes in length, is one of the band’s longest uninterrupted songs; a tour de force that requires multiple listens to truly appreciate its majesty, following “Echoes” and “Atom Heart Mother”.

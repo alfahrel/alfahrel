@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/1oYeGnAbyODhUHO4jOMW9v?si=bf6e0254d1e844bc"
 ---
 
-## About
 Alan’s Psychedelic Breakfast is a three-part instrumental track that serves as the finale for the album Atom Heart Mother.
 
 It is constructed as an audio scene of Pink Floyd roadie Alan Styles having breakfast, interrupted three times by instrumental musical pieces.

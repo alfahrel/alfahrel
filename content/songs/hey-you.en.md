@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/7F02x6EKYIQV3VcTaTm7oN?si=ee6d4e8ac1664f8c"
 ---
 
-## About
 Immediately after finishing his wall, Pink begins to wonder (too little, too late) whether he’s made the right decision in completely isolating himself from the world.
 
 ## Lyrics

@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5MZALWjwQRX0RsZt31HlNP?si=78befc80009d4477"
 ---
 
-## Tentang
 Lagu ke-3 dalam album Atom Heart Mother milik Pink Floyd yang dirilis pada tahun 1970. Lagu ini ditulis, digubah, dan dinyanyikan oleh Richard Wright. Lagu ini mungkin bercerita tentang kenangan akan hubungan satu malam dengan para gadis yang ia temui saat tur bersama band tersebut.
 
 Ini adalah satu-satunya lagu lain dari album Atom Heart Mother yang menampilkan bagian alat musik tiup logam yang juga digunakan dalam suite berjudul sama.

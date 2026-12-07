@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5F7YHcQPCRUNfUehsjgAu1?si=ef4a4a7f4bc949c9"
 ---
 
-## About
 An instrumental track following the song “Wot’s… Uh the Deal.”
 
 The tune is similar to that of the third track on the album, “Burning Bridges”, but further experiments with the themes and leitmotifs of the tune. The time signature was also changed from 6/8 to 4/4.

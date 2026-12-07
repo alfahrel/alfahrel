@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/7kriFJLY2KOhw5en9iI2jb?si=0e0a82a4e219435d"
 ---
 
-## About
 This is considered the first big Pink Floyd song in their prog rock era, and is considered the preview to The Dark Side of the Moon. The song is about humans and how amazing is the way they react to each other.
 
 The lyrics bear inspiration to John Lennon’s “Across the Universe” which is alluded in some lines.

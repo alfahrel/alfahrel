@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2loweLvzkHJTe7sbbw1nO8?si=e574ff7e1d554773"
 ---
 
-## Tentang
 Lagu terakhir dari album *Obscured By Clouds* yang menggunakan lirik berbahasa Inggris, “Stay”, adalah salah satu dari hanya tiga lagu yang dikreditkan kepada duet Waters/Wright.
 
 Karena kredit album mencantumkan nama keduanya dalam urutan “Wright, Waters”, dan lirik yang menceritakan refleksi setelah hubungan satu malam tersebut mirip dengan lirik lagu Wright sebelumnya, “Summer ‘68”, maka ada kemungkinan—meski belum dikonfirmasi—bahwa Wright-lah yang menulis lirik lagu ini.

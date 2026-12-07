@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/0vI64OhYqTo6KYswDlx0yT?si=d58d5a7f8757471a"
 ---
 
-## About
 The song was sung by David Gilmour and features samples of Stephen Hawking’s electronic voice, taken from a BT television advertisement. Gilmour chose to use the speech after crying to the commercial, which he described as
 
 "the most powerful piece of television advertising that I’ve ever seen in my life."

@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2DVkYfl2YuOMlRfC98srEG?si=1721475468e140b4"
 ---
 
-## About
 Pink wars within himself as his insane, dictator rants culminate in shouts of ethnic cleansing, effectively turning him into the very sort of force that killed his father.
 
 ## Lyrics

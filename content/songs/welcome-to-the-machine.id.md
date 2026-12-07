@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5VWC7v2dC2K0SIIjT9WTLN?si=589148fdf2dd416f"
 ---
 
-## Tentang
 “Welcome to the Machine” adalah lagu kedua dalam album studio ke-9 Pink Floyd, *Wish You Were Here*.
 
 Lagu ini dapat ditafsirkan dalam dua cara utama:

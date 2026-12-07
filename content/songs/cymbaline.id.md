@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/6DtilR2YyfH1eAmxB7CseW?si=f667f7d838db4362"
 ---
 
-## Tentang
 “Cymbaline” adalah lagu Pink Floyd dari album *Soundtrack from the Film More*.
 
 Liriknya dengan jelas menceritakan kisah sebuah “mimpi buruk”, yang merupakan judul lagu tersebut saat pertama kali diperkenalkan dalam konser tur *The Man and The Journey* milik Floyd.

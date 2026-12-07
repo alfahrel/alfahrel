@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/0gEaeqVRHPzRc7HMXtOKc7?si=7488174ff9364ec7"
 ---
 
-## Tentang
 “Pigs (Three Different Ones)” adalah bagian kedua dari siklus tiga lagu dalam album *Animals* (yang diapit oleh “Pigs On The Wing” bagian satu dan dua). Setelah sebelumnya memperkenalkan “anjing-anjing”, yang meninggikan dan memperkaya diri mereka sendiri dengan mengorbankan orang lain, lagu ini menggambarkan tiga “babi” yang melanggengkan ketidakadilan dan penderitaan sambil mempertahankan cengkeraman mereka atas kekuasaan.
 
 Penggunaan kata “pig” sebagai istilah slang untuk polisi di banyak negara berbahasa Inggris hanyalah kebetulan. Lirik lagu ini tidak menggambarkan penegak hukum, melainkan politik; sebuah kiasan terhadap karakter babi dalam novel George Orwell, *Animal Farm*, yang menjadi inspirasi bagi *Animals*. Babi-babi dalam cerita Orwell menyamar sebagai pemimpin yang baik hati sambil memanipulasi ketakutan hewan-hewan ternak lainnya (proletariat) untuk menyelesaikan dendam pribadi dan memperluas kepentingan mereka sendiri. Tentu saja, hal ini hanya berujung pada janji-janji yang diingkari dan penindasan.

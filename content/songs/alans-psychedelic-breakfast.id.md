@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/1oYeGnAbyODhUHO4jOMW9v?si=bf6e0254d1e844bc"
 ---
 
-## Tentang
 “Alan’s Psychedelic Breakfast” adalah lagu instrumental tiga bagian yang berfungsi sebagai penutup album *Atom Heart Mother*.
 
 Lagu ini disusun sebagai adegan audio yang menggambarkan Alan Styles, seorang roadie Pink Floyd, sedang sarapan, yang tiga kali terputus oleh potongan-potongan musik instrumental.

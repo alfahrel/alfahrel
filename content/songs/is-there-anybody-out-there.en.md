@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5HAjss9faCAowGY8dM24r6?si=6a06b41f19934bee"
 ---
 
-## About
 In questioning whether anybody is out there, Pink begins to realize the expansiveness of his wall and the consequences of his self-imposed reclusion. The track would later name a live album of The Wall tour.
 
 ## Lyrics

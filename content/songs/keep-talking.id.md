@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/0vI64OhYqTo6KYswDlx0yT?si=d58d5a7f8757471a"
 ---
 
-## Tentang
 Lagu tersebut dinyanyikan oleh David Gilmour dan menampilkan cuplikan suara elektronik Stephen Hawking, yang diambil dari sebuah iklan televisi BT. Gilmour memutuskan untuk menggunakan cuplikan suara tersebut setelah terharu menyaksikan iklan tersebut, yang ia gambarkan sebagai
 
 “iklan televisi paling mengesankan yang pernah saya lihat sepanjang hidup saya.”

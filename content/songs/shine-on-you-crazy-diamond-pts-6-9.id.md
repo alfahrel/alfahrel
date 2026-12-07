@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/21j1PsCiTaO8ZW88UZrh3A?si=f0dc0fff26cb437d"
 ---
 
-## Tentang
 Lagu penutup dari album studio ke-9 Pink Floyd, *Wish You Were Here*, sekaligus kelanjutan dari lagu pembuka album tersebut.
 
 Sama seperti lagu pembuka album tersebut, liriknya terus memberikan penghormatan kepada kejayaan dan kejatuhan mantan anggota band, Syd Barrett.

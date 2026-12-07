@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5VWC7v2dC2K0SIIjT9WTLN?si=589148fdf2dd416f"
 ---
 
-## About
 “Welcome to the Machine” is the 2nd track on Pink Floyd’s 9th studio album, Wish You Were Here.
 
 The song could be interpreted in two main ways:

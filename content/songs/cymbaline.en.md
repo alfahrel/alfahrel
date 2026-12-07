@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/6DtilR2YyfH1eAmxB7CseW?si=f667f7d838db4362"
 ---
 
-## About
 “Cymbaline” is a Pink Floyd song from the album, Soundtrack from the Film More.
 
 Its lyrics vividly tell the tale of a “nightmare”, which was the title of the song when it was first introduced in Floyd’s The Man and The Journey Tour shows.

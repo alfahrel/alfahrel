@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/6an16oJkgHMlEgTMgtfIP9?si=3c85c0e05d4f470a"
 ---
 
-## Tentang
 Lagu “Absolutely Curtains”, yang terinspirasi dari album *Obscured By Clouds* milik Pink Floyd, dapat dibagi menjadi dua bagian:
 
 - Bagian pertama adalah komposisi instrumental yang penuh suasana dari Pink Floyd

@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5HNCy40Ni5BZJFw1TKzRsC?si=6fd8b32995854e23"
 ---
 
-## Tentang
 Perjalanan emosional Pink ke masa lalu terputus sekaligus semakin memuncak ketika tim manajemennya mendobrak masuk ke kamar hotel dan meminta seorang dokter menyuntiknya dengan obat yang akan membangunkannya dari kelesuan akibat pengaruh obat-obatan, guna memastikan ia masih bisa tampil dalam konser malam itu.
 
 Roger Waters menulis lirik tersebut terinspirasi oleh pengalamannya saat disuntik obat penenang sebelum konser di Philadelphia pada tahun 1977:

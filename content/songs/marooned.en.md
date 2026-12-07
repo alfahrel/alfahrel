@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/6bIPHR8AJG5HAcn9oF21Ma?si=e0b4604ea9774b03"
 ---
 
-## About
 “Marooned” is the fourth track on Pink Floyd’s 1994 studio album The Division Bell.
 
 It earned a Grammy Award in 1995 in the category “Best Rock Instrumental Performance”. It was the only Grammy that Pink Floyd ever received.

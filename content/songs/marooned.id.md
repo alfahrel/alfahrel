@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/6bIPHR8AJG5HAcn9oF21Ma?si=e0b4604ea9774b03"
 ---
 
-## Tentang
 “Marooned” adalah lagu keempat dalam album studio Pink Floyd tahun 1994 berjudul *The Division Bell*.
 
 Lagu ini meraih Penghargaan Grammy pada tahun 1995 dalam kategori “Penampilan Instrumental Rock Terbaik”. Ini adalah satu-satunya Penghargaan Grammy yang pernah diraih Pink Floyd.

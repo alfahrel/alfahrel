@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/1Pt7RPrjEQfzpPA9PS5aZj?si=657f9c4988214fda"
 ---
 
-## Tentang
 Sebagai lagu utama dalam album Atom Heart Mother tahun 1970, ini adalah lagu Pink Floyd terpanjang yang tidak dipotong (lagu terpanjang yang dipotong adalah “Shine On You Crazy Diamond,” yang terdiri dari bagian 1–5 dan 6–9), dengan durasi 23 menit 44 detik.
 
 “Atom Heart Mother” adalah lagu rock simfonik, yang merupakan perpaduan antara suara orkestra dan rock. Lagu ini menampilkan Ron Geesin Orchestra, serta John Alldis Choir. Satu-satunya lagu lain dalam album ini yang juga menampilkan hal serupa (serta satu-satunya lagu lain dalam seluruh diskografi Pink Floyd) adalah “Summer ‘68”.

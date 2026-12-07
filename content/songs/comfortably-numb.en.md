@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5HNCy40Ni5BZJFw1TKzRsC?si=6fd8b32995854e23"
 ---
 
-## About
 Pink’s emotional journey into the past is both interrupted and heightened when his management breaks into the hotel room and has a doctor inject him with a drug that will snap him out of his drug-induced malaise, ensuring that he can still perform at a concert later that evening.
 
 Roger Waters wrote the lyrics inspired by an experience where he was injected with tranquilizers before a 1977 concert in Philadelphia:

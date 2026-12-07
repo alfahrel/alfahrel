@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/4572xNdecYYfXEke0hvbfz?si=d943a7797c724efb"
 ---
 
-## Tentang
 “Dramatic Theme” merupakan reprise dari lagu “Main Theme” dari album Soundtrack dari Film More.
 
 Sekali lagi merupakan karya instrumental pendek, versi ini lebih mengandalkan penampilan David Gilmour pada gitar.

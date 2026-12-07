@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2GoeLsETNdx8lRoWW2aeNj?si=1309dc00745d4608"
 ---
 
-## About
 The final lead vocal from Richard Wright on a Pink Floyd album, “Wearing The Inside Out” is also the only Pink Floyd track to feature no writing credit to either David Gilmour or Roger Waters since The Dark Side Of The Moon, 21 years prior to this album.
 
 The music was composed by Richard Wright, while the lyrics were provided by Anthony Moore.

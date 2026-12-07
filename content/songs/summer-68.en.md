@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5MZALWjwQRX0RsZt31HlNP?si=78befc80009d4477"
 ---
 
-## About
 Track #3 on Pink Floyd’s 1970 album Atom Heart Mother. This song was written, composed and sung by Richard Wright. This song could be about dwelling on one-night-stands with girls he met touring with the band.
 
 This is the only other song from Atom Heart Mother to feature the brass section that was used on the titular suite.

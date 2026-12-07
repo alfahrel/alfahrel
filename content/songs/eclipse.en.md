@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"
   spotifyUrl: "https://open.spotify.com/track/1tDWVeCR9oWGX8d5J9rswk?si=f7ad710a11d04953"
 ---
-## About
 “Eclipse” is the tenth and final track from British progressive rock band Pink Floyd’s 1973 album, The Dark Side of the Moon.
 
 It is by Roger Waters, with harmonies by David Gilmour. After Waters left, Gilmour sang the lead when performing live.

@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/7kriFJLY2KOhw5en9iI2jb?si=0e0a82a4e219435d"
 ---
 
-## Tentang
 Lagu ini dianggap sebagai lagu besar pertama Pink Floyd pada era rock progresif mereka, dan dianggap sebagai pratinjau dari album *The Dark Side of the Moon*. Lagu ini bercerita tentang manusia dan betapa menakjubkannya cara mereka bereaksi satu sama lain.
 
 Liriknya terinspirasi oleh lagu John Lennon berjudul “Across the Universe”, yang disinggung dalam beberapa baris lirik.

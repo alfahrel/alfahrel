@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"
   spotifyUrl: "https://open.spotify.com/track/2ctvdKmETyOzPb2GiJJT53?si=299b7434f8684e4d"
 ---
-## Tentang
 Sebagai kelanjutan dari lagu pembuka album “Speak to Me,” yang mengalir mulus ke “Breathe,” inilah pertama kalinya kita mendengar lirik dalam lagu tersebut.
 
 Lagu ini secara longgar terinspirasi dari penampilan Roger Waters dan Ron Geesin dalam “Breathe,” sebuah lagu yang dibuat dan direkam untuk film dokumenter tahun 1970, *The Body*. Versi ini tidak melibatkan Geesin, seorang komposer yang sebelumnya bekerja pada album *Atom Heart Mother* hanya tiga tahun sebelumnya. Sebaliknya, lagu ini dikreditkan kepada David Gilmour, Richard Wright, dan Roger Waters.

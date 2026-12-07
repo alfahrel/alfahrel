@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/6pnwfWyaWjQiHCKTiZLItr?si=fa278ceea6884241"
 ---
 
-## Tentang
 “Shine On You Crazy Diamond” ditulis tentang Syd Barrett (julukannya, SYD, secara langsung dirujuk dalam inisial judul lagu tersebut), salah satu anggota band pendiri. Barrett hengkang dari band setelah perilisan album pertama mereka, *Piper at the Gates of Dawn*, akibat kondisi kejiwaannya yang rapuh (yang semakin memburuk akibat kebiasaannya mengonsumsi LSD), dan digantikan oleh David Gilmour.
 
 Barrett selalu menjadi sumber inspirasi. Bahkan, setelah bertahun-tahun tidak berhubungan dengan anggota band mana pun, Barrett tiba-tiba masuk ke studio dengan kepala yang dicukur botak saat sesi rekaman lagu ini berlangsung. Roger Waters, teman masa kecilnya, pada awalnya bahkan tidak mengenalinya. Setelah sekitar empat puluh lima menit, ia pun menangis tersedu-sedu saat menyadari bahwa orang asing ini adalah teman lamanya.

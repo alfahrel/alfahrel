@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/5HAjss9faCAowGY8dM24r6?si=6a06b41f19934bee"
 ---
 
-## Tentang
 Saat mempertanyakan apakah ada orang lain di luar sana, Pink mulai menyadari betapa luasnya tembok yang ia bangun serta konsekuensi dari pengasingan diri yang ia pilih sendiri. Lagu tersebut kemudian menjadi judul album live dari tur The Wall.
 
 ## Lirik

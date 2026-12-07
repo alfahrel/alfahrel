@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/rimpang.png"
   spotifyUrl: "https://open.spotify.com/track/36ioek0ysezNdHVAPtfhKx?si=8661e397ba774dfb"
 ---
-## About
 -
 
 ## Lyrics

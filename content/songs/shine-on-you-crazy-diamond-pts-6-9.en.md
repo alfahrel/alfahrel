@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/21j1PsCiTaO8ZW88UZrh3A?si=f0dc0fff26cb437d"
 ---
 
-## About
 The closing track from Pink Floyd’s 9th studio album, Wish You Were Here and a continuation of the first track on the album.
 
 Much like the album’s opener, the lyrics continue to pay homage to the greatness and the downfall of former band member, Syd Barrett.

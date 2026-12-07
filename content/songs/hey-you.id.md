@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/7F02x6EKYIQV3VcTaTm7oN?si=ee6d4e8ac1664f8c"
 ---
 
-## Tentang
 Segera setelah menyelesaikan temboknya, Pink mulai bertanya-tanya (terlambat dan tidak cukup) apakah ia telah mengambil keputusan yang tepat dengan benar-benar mengisolasi diri dari dunia.
 
 ## Lirik

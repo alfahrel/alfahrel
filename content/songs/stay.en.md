@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2loweLvzkHJTe7sbbw1nO8?si=e574ff7e1d554773"
 ---
 
-## About
 The last song from Obscured By Clouds featuring English lyrics, “Stay” is one of only three songs credited to the Waters/Wright pair.
 
 As the album credits to both in the “Wright, Waters” order, and the lyrics about reflections after a one-night stand echo those of Wright’s previous “Summer ‘68”, it is possible yet unconfirmed that Wright wrote the lyrics of this song.

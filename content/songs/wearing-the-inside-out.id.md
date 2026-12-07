@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2GoeLsETNdx8lRoWW2aeNj?si=1309dc00745d4608"
 ---
 
-## Tentang
 Sebagai lagu terakhir yang dinyanyikan oleh Richard Wright sebagai vokalis utama dalam album Pink Floyd, “Wearing The Inside Out” juga merupakan satu-satunya lagu Pink Floyd yang tidak mencantumkan nama David Gilmour maupun Roger Waters sebagai penulis lagu sejak album *The Dark Side Of The Moon*, 21 tahun sebelum album ini dirilis.
 
 Musiknya digubah oleh Richard Wright, sedangkan liriknya ditulis oleh Anthony Moore.

@@ -13,7 +13,6 @@ songMeta:
   spotifyUrl: "https://open.spotify.com/track/2jvuMDqBK04WvCYYz5qjvG?si=f0d16164026e45c0"
 ---
 
-## Tentang
 “Dogs”, yang awalnya berjudul “You’ve Gotta Be Crazy”, bermula sebagai sesi jam yang luas dan bebas, yang kemudian diubah menjadi sebuah suite bertahap tentang kesedihan yang timbul akibat upaya mencari tempat di dunia ini dan terjebak dalam hiruk-pikuk kehidupan sehari-hari.
 
 Secara tematis, lagu ini menggambarkan orang-orang dalam kehidupan yang dilambangkan sebagai anjing. “Dogs”, yang berdurasi lebih dari 17 menit, adalah salah satu lagu terpanjang tanpa jeda dari band ini; sebuah karya agung yang membutuhkan beberapa kali pendengaran untuk benar-benar menghargai keagungan lagu ini, menyusul “Echoes” dan “Atom Heart Mother”.

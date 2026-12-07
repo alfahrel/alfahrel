@@ -12,7 +12,6 @@ songMeta:
   coverImage: "images/album_covers/the-dark-side-of-the-moon.png"
   spotifyUrl: "https://open.spotify.com/track/2ctvdKmETyOzPb2GiJJT53?si=299b7434f8684e4d"
 ---
-## About
 As the continuation to the album’s opening track “Speak to Me,” which seamlessly segues into “Breathe,” it is the first time we hear any lyrics.
 
 This track is loosely based off Roger Waters' and Ron Geesin’s performance on “Breathe,” a track made and recorded for the 1970 documentary, The Body. This version saw no help from Geesin, a composer who previously worked on Atom Heart Mother only three years before. Instead, this song is credited to David Gilmour, Richard Wright and Roger Waters.
