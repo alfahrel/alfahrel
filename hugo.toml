@@ -31,7 +31,7 @@ defaultContentLanguageInSubdir = true
 
     [[languages.en.menus.main]]
       identifier = "library"
-      name = "library"
+      name = "Library"
       pageRef = "/library"
       weight = 10
 
