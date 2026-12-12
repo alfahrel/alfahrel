@@ -1,5 +1,5 @@
 ---
-title: "Kejahatan dan Hukuman"
+title: "Crime and Punishment"
 date: '2024-01-07T04:18:28+07:00'
 bookMeta:
   author: "Fyodor Dostoyevsky"

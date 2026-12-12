@@ -1,5 +1,5 @@
 ---
-title: "Man`s Search for Meaning"
+title: "Pencarian Manusia akan Makna"
 date: '2023-08-02T04:18:28+07:00'
 bookMeta:
   author: "Viktor E. Frankl"

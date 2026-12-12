@@ -1,5 +1,5 @@
 ---
-title: "Metamorfosis"
+title: "The Metamorphosis"
 date: '2025-12-05T16:22:28+07:00'
 bookMeta:
   author: "Franz Kafka"

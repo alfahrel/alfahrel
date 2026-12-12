@@ -1,5 +1,5 @@
 ---
-title: "Berapa Luas Tanah yang Dibutuhkan Seorang Manusia"
+title: "How Much Land Does a Man Need?"
 date: '2026-05-14T04:18:28+07:00'
 bookMeta:
   author: "Leo Tolstoy"

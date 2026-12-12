@@ -1,5 +1,5 @@
 ---
-title: "A Thousand Plateaus"
+title: "Seribu Dataran Tinggi"
 date: '2026-06-12T03:18:28+07:00'
 bookMeta:
   author: "Gilles Deleuze and Felix Guattari"

@@ -1,5 +1,5 @@
 ---
-title: "The Interpretation of Dreams"
+title: "Penafsiran Mimpi"
 date: '2024-02-27T04:18:28+07:00'
 bookMeta:
   author: "Sigmund Freud"

@@ -1,5 +1,5 @@
 ---
-title: "Amoral"
+title: "Immoralist"
 date: '2026-05-07T04:18:28+07:00'
 bookMeta:
   author: "Andre Gide"

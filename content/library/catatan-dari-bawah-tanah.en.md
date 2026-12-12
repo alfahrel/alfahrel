@@ -1,5 +1,5 @@
 ---
-title: "Catatan dari Bawah Tanah"
+title: "Notes from Underground"
 date: '2024-01-08T04:18:28+07:00'
 bookMeta:
   author: "Fyodor Dostoevsky"

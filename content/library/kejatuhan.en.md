@@ -1,5 +1,5 @@
 ---
-title: "Kejatuhan"
+title: "The Fall"
 date: '2023-08-05T04:18:28+07:00'
 bookMeta:
   author: "Albert Camus"

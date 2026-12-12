@@ -1,5 +1,5 @@
 ---
-title: "Straw Dogs: Thoughts on Humans and Other Animals"
+title: "Straw Dogs: Refleksi tentang Manusia dan Hewan Lainnya"
 date: '2025-02-17T04:10:28+07:00'
 bookMeta:
   author: "John Gray"

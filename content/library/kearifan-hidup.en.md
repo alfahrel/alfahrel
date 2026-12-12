@@ -1,5 +1,5 @@
 ---
-title: "Kearifan Hidup"
+title: "The Wisdom of Life"
 date: '2026-06-10T04:18:28+07:00'
 bookMeta:
   author: "Arthur Schopenhauer"

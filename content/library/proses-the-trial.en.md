@@ -1,5 +1,5 @@
 ---
-title: "Proses (The Trial)"
+title: "The Trial"
 date: '2026-11-21T03:18:28+07:00'
 bookMeta:
   author: "Franz Kafka"

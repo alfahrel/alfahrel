@@ -1,5 +1,5 @@
 ---
-title: "Senjakala Berhala dan Anti-Krist"
+title: "Twilight of the Idols and The Antichrist"
 date: '2023-06-21T04:18:28+07:00'
 bookMeta:
   author: "Friedrich Nietzsche"

@@ -1,5 +1,5 @@
 ---
-title: "Sebuah Penyelidikan Tentang Pemahaman Manusia"
+title: "An Enquiry Concerning Human Understanding"
 date: '2026-05-23T04:18:28+07:00'
 bookMeta:
   author: "David Hume"

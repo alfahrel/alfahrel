@@ -1,5 +1,5 @@
 ---
-title: "Karl Marx; Pengantar untuk Pemula"
+title: "Marx: A Very Short Introduction"
 date: '2023-05-05T04:18:28+07:00'
 bookMeta:
   author: "Peter Singer"

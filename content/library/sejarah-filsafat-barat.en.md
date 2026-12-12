@@ -1,5 +1,5 @@
 ---
-title: "Sejarah Filsafat Barat"
+title: "A History of Western Philosophy"
 date: '2023-04-18T04:18:28+07:00'
 bookMeta:
   author: "Bertrand Russell"

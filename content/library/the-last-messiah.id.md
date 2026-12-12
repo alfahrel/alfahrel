@@ -1,5 +1,5 @@
 ---
-title: "The Last Messiah"
+title: "Mesias Terakhir"
 date: '2025-03-17T04:18:28+07:00'
 bookMeta:
   author: "Peter Wessel Zapffe"

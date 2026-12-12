@@ -1,5 +1,5 @@
 ---
-title: "Enchiridion dan Kumpulan Fragmen"
+title: "Enchiridion and Selected Fragments"
 date: '2026-05-07T03:18:28+07:00'
 bookMeta:
   author: "Epictetus"

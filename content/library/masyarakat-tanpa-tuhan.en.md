@@ -1,5 +1,5 @@
 ---
-title: "Masyarakat Tanpa Tuhan"
+title: "Society Without God"
 date: '2023-06-14T04:18:28+07:00'
 bookMeta:
   author: "Phil Zuckerman"

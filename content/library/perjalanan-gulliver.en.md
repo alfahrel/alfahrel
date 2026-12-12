@@ -1,5 +1,5 @@
 ---
-title: "Perjalanan Gulliver"
+title: "Gulliver's Travels"
 date: '2025-12-05T05:18:28+07:00'
 bookMeta:
   author: "Jonathan Swift"

@@ -1,5 +1,5 @@
 ---
-title: "The World as Will and Representation Volume I"
+title: "Dunia sebagai Kehendak dan Representasi Jilid I"
 date: '2025-12-17T02:07:46+07:00'
 bookMeta:
   author: "Arthur Schopenhauer"

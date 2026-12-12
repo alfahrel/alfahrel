@@ -1,5 +1,5 @@
 ---
-title: "Filsafat Nietzsche"
+title: "Nietzsche and Philosophy"
 date: '2026-05-22T04:18:28+07:00'
 bookMeta:
   author: "Gilles Deleuze"

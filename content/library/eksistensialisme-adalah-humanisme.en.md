@@ -1,5 +1,5 @@
 ---
-title: "Eksistensialisme adalah Humanisme"
+title: "Existentialism Is a Humanism"
 date: '2024-04-29T03:22:28+07:00'
 bookMeta:
   author: "Jean-Paul Sartre"

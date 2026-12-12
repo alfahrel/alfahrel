@@ -1,5 +1,5 @@
 ---
-title: "Meditations on First Philosophy"
+title: "Renungan tentang Filsafat Pertama"
 date: '2026-06-10T03:18:28+07:00'
 bookMeta:
   author: "René Descartes"

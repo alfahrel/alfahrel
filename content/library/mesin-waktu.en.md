@@ -1,5 +1,5 @@
 ---
-title: "Mesin Waktu"
+title: "The Time Machine"
 date: '2026-05-26T04:18:28+07:00'
 bookMeta:
   author: "H. G. Wells"

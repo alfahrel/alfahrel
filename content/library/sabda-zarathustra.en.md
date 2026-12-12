@@ -1,5 +1,5 @@
 ---
-title: "Sabda Zarathustra (Thus Spoke Zarathustra)"
+title: "Thus Spoke Zarathustra"
 date: '2023-06-18T04:18:28+07:00'
 bookMeta:
   author: "Friedrich Nietzsche"

@@ -1,5 +1,5 @@
 ---
-title: "Fear and Trembling"
+title: "Ketakutan dan Gemetar"
 date: '2026-11-11T23:22:28+07:00'
 bookMeta:
   author: "Søren Kierkegaard"

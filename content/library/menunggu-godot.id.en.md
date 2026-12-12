@@ -1,5 +1,5 @@
 ---
-title: "Menunggu Godot"
+title: "Waiting for Godot"
 date: '2023-05-18T04:18:28+07:00'
 bookMeta:
   author: "Samuel Beckett"

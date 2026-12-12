@@ -1380,19 +1380,6 @@
                 href="http://localhost:1313/id/library/ecce-homo/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/library/senjakala-berhala-dan-anti-krist/</loc>
-    <lastmod>2023-06-21T04:18:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/library/senjakala-berhala-dan-anti-krist/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/library/senjakala-berhala-dan-anti-krist/"
-                />
-  </url><url>
     <loc>http://localhost:1313/en/library/the-gay-science/</loc>
     <lastmod>2023-06-21T04:18:28+07:00</lastmod>
     <xhtml:link
@@ -1404,6 +1391,19 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/library/the-gay-science/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/en/library/senjakala-berhala-dan-anti-krist/</loc>
+    <lastmod>2023-06-21T04:18:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/library/senjakala-berhala-dan-anti-krist/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/library/senjakala-berhala-dan-anti-krist/"
                 />
   </url><url>
     <loc>http://localhost:1313/en/library/lahirnya-tragedi/</loc>

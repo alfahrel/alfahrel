@@ -1,5 +1,5 @@
 ---
-title: "Penderitaan Pemuda Werther"
+title: "The Sorrows of Young Werther"
 date: '2024-10-17T03:22:28+07:00'
 bookMeta:
   author: "Johann Wolfgang von Goethe"

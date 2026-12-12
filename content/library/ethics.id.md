@@ -1,5 +1,5 @@
 ---
-title: "Ethics: Proved in Geometrical Order"
+title: "Etika: Dibuktikan dalam Tatanan Geometris"
 date: '2026-06-05T04:18:28+07:00'
 bookMeta:
   author: "Baruch Spinoza"

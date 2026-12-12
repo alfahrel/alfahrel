@@ -1,5 +1,5 @@
 ---
-title: "Sejarah Tuhan"
+title: "A History of God"
 date: '2023-06-15T04:18:28+07:00'
 bookMeta:
   author: "Karen Armstrong"

@@ -1,5 +1,5 @@
 ---
-title: "Negeri Binatang"
+title: "Animal Farm"
 date: '2026-10-23T04:22:28+07:00'
 bookMeta:
   author: "George Orwell"

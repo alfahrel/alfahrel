@@ -1,5 +1,5 @@
 ---
-title: "The History of Java"
+title: "Sejarah Jawa"
 date: '2023-08-23T04:18:28+07:00'
 bookMeta:
   author: "Thomas Stamford Raffles"

@@ -1,5 +1,5 @@
 ---
-title: "Upanisad-Upanisad Utama"
+title: "The Principal Upanisads"
 date: '2026-09-27T01:49:24+07:00'
 bookMeta:
   author: "S. Radhakrishnan"

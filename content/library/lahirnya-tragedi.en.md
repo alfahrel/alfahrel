@@ -1,5 +1,5 @@
 ---
-title: "Lahirnya Tragedi"
+title: "The Birth of Tragedy"
 date: '2023-06-19T04:18:28+07:00'
 bookMeta:
   author: "Friedrich Nietzsche"

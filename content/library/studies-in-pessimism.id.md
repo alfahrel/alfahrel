@@ -1,5 +1,5 @@
 ---
-title: "Studies in Pessimism"
+title: "Studi tentang Pesimisme"
 date: '2026-12-06T16:48:28+07:00'
 bookMeta:
   author: "Arthur Schopenhauer"

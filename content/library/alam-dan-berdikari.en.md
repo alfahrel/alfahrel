@@ -1,5 +1,5 @@
 ---
-title: "Alam & Berdikari"
+title: "Nature & Self-Reliance"
 date: '2025-11-11T04:18:28+07:00'
 bookMeta:
   author: "Ralph Waldo Emerson"

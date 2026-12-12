@@ -1,5 +1,5 @@
 ---
-title: "The Trouble with Being Born"
+title: "Masalah yang Timbul Saat Lahir"
 date: '2026-06-12T04:18:28+07:00'
 bookMeta:
   author: "E. M. Cioran"

@@ -1,5 +1,5 @@
 ---
-title: "Manifesto Partai Komunis"
+title: "The Communist Manifesto"
 date: '2023-07-12T04:18:28+07:00'
 bookMeta:
   author: "Karl Marx"

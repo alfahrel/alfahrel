@@ -1,5 +1,5 @@
 ---
-title: "Civilization and Its Discontents"
+title: "Peradaban dan Ketidakpuasan-ketidakpuasannya"
 date: '2024-04-29T04:18:28+07:00'
 bookMeta:
   author: "Sigmund Freud"

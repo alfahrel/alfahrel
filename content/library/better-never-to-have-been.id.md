@@ -1,5 +1,5 @@
 ---
-title: "Better Never to Have Been: The Harm of Coming into Existence"
+title: "Lebih Baik Tidak Pernah Ada: Dampak Buruk dari Keberadaan"
 date: '2026-11-30T04:22:28+07:00'
 bookMeta:
   author: "David Benatar"

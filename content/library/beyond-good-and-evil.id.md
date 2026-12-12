@@ -1,5 +1,5 @@
 ---
-title: "Beyond Good and Evil"
+title: "Melampaui Baik dan Jahat"
 date: '2023-06-17T04:18:28+07:00'
 bookMeta:
   author: "Friedrich Nietzsche"

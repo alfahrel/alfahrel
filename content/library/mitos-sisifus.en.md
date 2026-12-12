@@ -1,5 +1,5 @@
 ---
-title: "Mitos Sisifus"
+title: "The Myth of Sisyphus"
 date: '2026-05-14T03:18:28+07:00'
 bookMeta:
   author: "Albert Camus"
