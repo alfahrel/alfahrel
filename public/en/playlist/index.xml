@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 23:23:28 +0700</lastBuildDate>
+			<lastBuildDate>Sun, 13 Dec 2026 23:23:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/en/playlist/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Signs of Life</title>
+				<link>http://localhost:1313/en/playlist/a-momentary-lapse-of-reason/</link>
+				<pubDate>Sun, 13 Dec 2026 23:23:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/playlist/a-momentary-lapse-of-reason/</guid>
+				<description>&lt;p&gt;With it taking 4 minutes to precede “Learning to Fly”, “Signs of Life” is the penultimate opener to Pink Floyd’s first album in four years, A Momentary Lapse of Reason. Ambient washes of sound, alienation, and the tone of being checked on by extraterrestrials adds this to one of Pink Floyd’s most weird Earthly songs.&lt;/p&gt;&#xA;&lt;h2 id=&#34;lyrics&#34;&gt;Lyrics&lt;a class=&#34;heading-anchor&#34; href=&#34;#lyrics&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;[Intro]&#xA;&lt;em&gt;Boat rowing&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;[Interlude: Nick Mason]&#xA;When the child-like view of the world went, nothing replaced it&amp;hellip; Nothing replaced it… Nothing replaced it…&#xA;I do not like being asked to&amp;hellip; I do not like being asked to&amp;hellip; I do not like being asked to&amp;hellip;&#xA;Other people replaced it&amp;hellip; Someone who knows&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Absolutely Curtains</title>
 				<link>http://localhost:1313/en/playlist/absolutely-curtains/</link>

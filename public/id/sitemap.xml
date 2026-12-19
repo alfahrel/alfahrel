@@ -41,6 +41,32 @@
                 href="http://localhost:1313/id/library/"
                 />
   </url><url>
+    <loc>http://localhost:1313/id/playlist/</loc>
+    <lastmod>2026-12-13T23:23:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/playlist/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/playlist/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/id/playlist/a-momentary-lapse-of-reason/</loc>
+    <lastmod>2026-12-13T23:23:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/playlist/a-momentary-lapse-of-reason/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/playlist/a-momentary-lapse-of-reason/"
+                />
+  </url><url>
     <loc>http://localhost:1313/id/playlist/absolutely-curtains/</loc>
     <lastmod>2026-12-06T23:23:28+07:00</lastmod>
     <xhtml:link
@@ -52,19 +78,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/playlist/absolutely-curtains/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/playlist/</loc>
-    <lastmod>2026-12-06T23:23:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/playlist/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/playlist/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/playlist/stay/</loc>
