@@ -4,7 +4,7 @@ date: '2026-12-06T16:49:28+07:00'
 bookMeta:
   author: "László Krasznahorkai"
   coverImage: "images/covers/satantango.png"
-  status: "Reading"
+  status: "Read"
   published: "1985"
   pages:  274
   type: Print
