@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 16:49:28 +0700</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 16:11:28 +0700</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/en/library/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>On the Heights of Despair</title>
+				<link>http://localhost:1313/en/library/on-the-heights-of-despair/</link>
+				<pubDate>Sat, 19 Dec 2026 16:11:28 +0700</pubDate>
+				<guid>http://localhost:1313/en/library/on-the-heights-of-despair/</guid>
+				<description>&lt;p&gt;Born of a terrible insomnia—&amp;ldquo;a dizzying lucidity which would turn even paradise into hell&amp;rdquo;—this book presents the youthful Emil Cioran, a self-described &amp;ldquo;Nietzsche still complete with his Zarathustra, his poses, his mystical clown&amp;rsquo;s tricks, a whole circus of the heights.&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;On the Heights of Despair shows Cioran&amp;rsquo;s first grappling with themes he would return to in his mature works: despair and decay, absurdity and alienation, futility and the irrationality of existence. It also presents Cioran as a connoisseur of apocalypse, a theoretician of despair, for whom writing and philosophy both share the &amp;ldquo;lyrical virtues&amp;rdquo; that alone lead to a metaphysical revelation.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Satantango</title>
 				<link>http://localhost:1313/en/library/satantango/</link>
