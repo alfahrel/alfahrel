@@ -41,6 +41,19 @@
                 href="http://localhost:1313/id/library/"
                 />
   </url><url>
+    <loc>http://localhost:1313/id/library/satantango/</loc>
+    <lastmod>2026-12-19T16:10:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/library/satantango/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/library/satantango/"
+                />
+  </url><url>
     <loc>http://localhost:1313/id/playlist/</loc>
     <lastmod>2026-12-13T23:23:28+07:00</lastmod>
     <xhtml:link
@@ -104,19 +117,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/playlist/mudmen/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/library/satantango/</loc>
-    <lastmod>2026-12-06T16:49:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/library/satantango/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/library/satantango/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/library/studies-in-pessimism/</loc>

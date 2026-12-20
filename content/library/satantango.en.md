@@ -1,6 +1,6 @@
 ---
 title: "Satantango"
-date: '2026-12-06T16:49:28+07:00'
+date: '2026-12-19T16:10:28+07:00'
 bookMeta:
   author: "László Krasznahorkai"
   coverImage: "images/covers/satantango.png"
