@@ -366,19 +366,6 @@
                 href="http://localhost:1313/id/playlist/in-the-flesh-reprise/"
                 />
   </url><url>
-    <loc>http://localhost:1313/id/playlist/comfortably-numb/</loc>
-    <lastmod>2026-11-16T02:18:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/playlist/comfortably-numb/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/playlist/comfortably-numb/"
-                />
-  </url><url>
     <loc>http://localhost:1313/id/playlist/is-there-anybody-out-there/</loc>
     <lastmod>2026-11-16T01:18:28+07:00</lastmod>
     <xhtml:link
@@ -390,19 +377,6 @@
                 rel="alternate"
                 hreflang="id-ID"
                 href="http://localhost:1313/id/playlist/is-there-anybody-out-there/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/playlist/hey-you/</loc>
-    <lastmod>2026-11-16T01:10:28+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/en/playlist/hey-you/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/playlist/hey-you/"
                 />
   </url><url>
     <loc>http://localhost:1313/id/playlist/echoes/</loc>
