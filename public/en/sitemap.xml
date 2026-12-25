@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/en/</loc>
-    <lastmod>2026-12-19T16:11:28+07:00</lastmod>
+    <lastmod>2026-12-25T15:00:28+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/en/library/</loc>
-    <lastmod>2026-12-19T16:11:28+07:00</lastmod>
+    <lastmod>2026-12-25T15:00:28+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
@@ -28,8 +28,21 @@
                 href="http://localhost:1313/id/library/"
                 />
   </url><url>
+    <loc>http://localhost:1313/en/library/on-the-suffering-of-the-world/</loc>
+    <lastmod>2026-12-25T15:00:28+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://localhost:1313/en/library/on-the-suffering-of-the-world/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="http://localhost:1313/id/library/on-the-suffering-of-the-world/"
+                />
+  </url><url>
     <loc>http://localhost:1313/en/library/on-the-heights-of-despair/</loc>
-    <lastmod>2026-12-19T16:11:28+07:00</lastmod>
+    <lastmod>2026-12-25T14:59:28+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"

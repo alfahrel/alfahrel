@@ -1,10 +1,10 @@
 ---
 title: "Di Puncak Keputusasaan"
-date: '2026-12-19T16:11:28+07:00'
+date: '2026-12-25T14:59:28+07:00'
 bookMeta:
   author: "E. M. Cioran"
   coverImage: "images/covers/on-the-heights-of-despair.png"
-  status: "Reading"
+  status: "Read"
   published: "1934"
   pages:  128
   type: Print
