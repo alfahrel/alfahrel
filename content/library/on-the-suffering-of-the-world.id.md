@@ -1,5 +1,5 @@
 ---
-title: "Tentang Penderitaan di Dunia"
+title: "Tentang Penderitaan Dunia"
 date: '2026-12-25T15:00:28+07:00'
 bookMeta:
   author: "Arthur Schopenhauer"
